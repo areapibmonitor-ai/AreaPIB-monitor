@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-11-28T17:45:00.423Z",
+  "createdAt": "2026-11-28T22:45:00.405Z",
   "dynamicData": {
     "notams": [
       {
@@ -2667,107 +2667,9 @@
     ],
     "snowtams": [
       {
-        "aerodrome": "EEKE",
-        "id": "63931462067846433",
-        "number": 190,
-        "runway": [
-          {
-            "adjacentSnowbanks": false,
-            "chemicalTreatment": false,
-            "designator": "05",
-            "driftingSnow": false,
-            "looseSand": false,
-            "thirds": [
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              },
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              },
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              }
-            ],
-            "time": "2026-11-28T11:27:00Z"
-          },
-          {
-            "adjacentSnowbanks": false,
-            "chemicalTreatment": true,
-            "designator": "17",
-            "driftingSnow": false,
-            "looseSand": false,
-            "thirds": [
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              },
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              },
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              }
-            ],
-            "time": "2026-11-28T11:25:00Z"
-          }
-        ]
-      },
-      {
-        "aerodrome": "EEPU",
-        "id": "63931469475495985",
-        "number": 339,
-        "runway": [
-          {
-            "adjacentSnowbanks": false,
-            "chemicalTreatment": false,
-            "designator": "03",
-            "driftingSnow": false,
-            "looseSand": false,
-            "thirds": [
-              {
-                "code": 6,
-                "condition": "DRY",
-                "coverage": "NR",
-                "depth": "NR"
-              },
-              {
-                "code": 6,
-                "condition": "DRY",
-                "coverage": "NR",
-                "depth": "NR"
-              },
-              {
-                "code": 6,
-                "condition": "DRY",
-                "coverage": "NR",
-                "depth": "NR"
-              }
-            ],
-            "time": "2026-11-28T13:30:00Z"
-          }
-        ]
-      },
-      {
         "aerodrome": "EETN",
-        "id": "63931477022127121",
-        "number": 1639,
+        "id": "63931495624568529",
+        "number": 1641,
         "runway": [
           {
             "adjacentSnowbanks": false,
@@ -2795,14 +2697,14 @@
                 "depth": "NR"
               }
             ],
-            "time": "2026-11-28T15:30:00Z"
+            "time": "2026-11-28T20:46:00Z"
           }
         ]
       }
     ]
   },
-  "id": "9f37211b-69e9-4663-aaa3-542d27dcb22d",
-  "identifier": "BRIEFING-20261128-83",
+  "id": "33bc1d69-4708-4739-a906-b7494c0d6a95",
+  "identifier": "BRIEFING-20261128-103",
   "pibType": "AREA",
   "request": {
     "exclude": [
@@ -2850,8 +2752,8 @@
       "type": "INCLUDE"
     },
     "traffic": "IV",
-    "validityEnd": "2026-11-29T17:45:00Z",
-    "validityStart": "2026-11-28T17:45:00Z"
+    "validityEnd": "2026-11-29T22:45:00Z",
+    "validityStart": "2026-11-28T22:45:00Z"
   },
   "serviceType": "FULL",
   "staticData": {
@@ -3050,11 +2952,6 @@
                   "link": false,
                   "referenceId": "63923080571984801",
                   "structureType": "REFERENCE"
-                },
-                {
-                  "link": false,
-                  "referenceId": "63931462067846433",
-                  "structureType": "REFERENCE"
                 }
               ],
               "staticDataId": "63544203142761216",
@@ -3076,11 +2973,6 @@
                 {
                   "link": false,
                   "referenceId": "63929827555199249",
-                  "structureType": "REFERENCE"
-                },
-                {
-                  "link": false,
-                  "referenceId": "63931469475495985",
                   "structureType": "REFERENCE"
                 }
               ],
@@ -3179,7 +3071,7 @@
                 },
                 {
                   "link": false,
-                  "referenceId": "63931477022127121",
+                  "referenceId": "63931495624568529",
                   "structureType": "REFERENCE"
                 }
               ],
