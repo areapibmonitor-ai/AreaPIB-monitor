@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-05T01:15:00.481Z",
+  "createdAt": "2026-12-05T09:00:00.433Z",
   "dynamicData": {
     "notams": [
       {
@@ -2762,48 +2762,189 @@
     ],
     "snowtams": [
       {
-        "aerodrome": "EETN",
-        "id": "63932013386909617",
-        "number": 1666,
+        "aerodrome": "EEKA",
+        "id": "63932045724715441",
+        "number": 180,
         "runway": [
           {
             "adjacentSnowbanks": false,
-            "chemicalTreatment": false,
-            "designator": "08",
+            "chemicalTreatment": true,
+            "designator": "14",
             "driftingSnow": false,
             "looseSand": false,
             "thirds": [
               {
                 "code": 5,
                 "condition": "WET",
-                "coverage": "50",
+                "coverage": "100",
                 "depth": "NR"
               },
               {
                 "code": 5,
                 "condition": "WET",
-                "coverage": "50",
+                "coverage": "100",
                 "depth": "NR"
               },
               {
                 "code": 5,
                 "condition": "WET",
-                "coverage": "50",
+                "coverage": "100",
                 "depth": "NR"
               }
             ],
-            "time": "2026-12-04T20:36:00Z"
+            "time": "2026-12-05T05:34:00Z"
           }
         ]
       },
       {
-        "aerodrome": "EETU",
-        "id": "63932017838257745",
-        "number": 899,
+        "aerodrome": "EEKE",
+        "id": "63932053842625777",
+        "number": 203,
+        "remarks": "RWY 17 DOWNGRADED. RWY 05 DOWNGRADED",
         "runway": [
           {
             "adjacentSnowbanks": false,
             "chemicalTreatment": false,
+            "designator": "05",
+            "driftingSnow": false,
+            "looseSand": false,
+            "thirds": [
+              {
+                "code": 1,
+                "condition": "FROST",
+                "coverage": "100",
+                "depth": "NR"
+              },
+              {
+                "code": 1,
+                "condition": "FROST",
+                "coverage": "100",
+                "depth": "NR"
+              },
+              {
+                "code": 1,
+                "condition": "FROST",
+                "coverage": "100",
+                "depth": "NR"
+              }
+            ],
+            "time": "2026-12-05T07:49:00Z"
+          },
+          {
+            "adjacentSnowbanks": false,
+            "chemicalTreatment": true,
+            "designator": "17",
+            "driftingSnow": false,
+            "looseSand": false,
+            "thirds": [
+              {
+                "code": 3,
+                "condition": "WET",
+                "coverage": "100",
+                "depth": "NR"
+              },
+              {
+                "code": 3,
+                "condition": "WET",
+                "coverage": "100",
+                "depth": "NR"
+              },
+              {
+                "code": 3,
+                "condition": "WET",
+                "coverage": "100",
+                "depth": "NR"
+              }
+            ],
+            "time": "2026-12-05T07:50:00Z"
+          }
+        ]
+      },
+      {
+        "aerodrome": "EEPU",
+        "id": "63932044805701489",
+        "number": 354,
+        "remarks": "RWY 03 UPGRADED",
+        "runway": [
+          {
+            "adjacentSnowbanks": false,
+            "chemicalTreatment": true,
+            "designator": "03",
+            "driftingSnow": false,
+            "looseSand": false,
+            "thirds": [
+              {
+                "code": 2,
+                "condition": "ICE",
+                "coverage": "75",
+                "depth": "NR"
+              },
+              {
+                "code": 2,
+                "condition": "ICE",
+                "coverage": "75",
+                "depth": "NR"
+              },
+              {
+                "code": 2,
+                "condition": "ICE",
+                "coverage": "75",
+                "depth": "NR"
+              }
+            ],
+            "time": "2026-12-05T05:19:00Z"
+          }
+        ]
+      },
+      {
+        "aerodrome": "EETN",
+        "apron": {
+          "allPoor": true
+        },
+        "id": "63932056987887345",
+        "number": 1672,
+        "runway": [
+          {
+            "adjacentSnowbanks": false,
+            "chemicalTreatment": false,
+            "designator": "08",
+            "driftingSnow": false,
+            "looseSand": false,
+            "thirds": [
+              {
+                "code": 4,
+                "condition": "FROST",
+                "coverage": "100",
+                "depth": "NR"
+              },
+              {
+                "code": 4,
+                "condition": "FROST",
+                "coverage": "100",
+                "depth": "NR"
+              },
+              {
+                "code": 4,
+                "condition": "FROST",
+                "coverage": "100",
+                "depth": "NR"
+              }
+            ],
+            "time": "2026-12-05T08:36:00Z"
+          }
+        ],
+        "taxiway": {
+          "allPoor": true
+        }
+      },
+      {
+        "aerodrome": "EETU",
+        "id": "63932037271518641",
+        "number": 900,
+        "runway": [
+          {
+            "adjacentSnowbanks": false,
+            "chemicalTreatment": true,
             "designator": "08",
             "driftingSnow": false,
             "looseSand": false,
@@ -2827,14 +2968,14 @@
                 "depth": "NR"
               }
             ],
-            "time": "2026-12-04T21:49:00Z"
+            "time": "2026-12-05T03:13:00Z"
           }
         ]
       }
     ]
   },
-  "id": "2b3250cb-05e0-4ad9-961e-da1ee7017df5",
-  "identifier": "BRIEFING-20261205-6",
+  "id": "848d131b-ad42-40e5-baa2-2b74f7b5a3ad",
+  "identifier": "BRIEFING-20261205-48",
   "pibType": "AREA",
   "request": {
     "exclude": [
@@ -2882,8 +3023,8 @@
       "type": "INCLUDE"
     },
     "traffic": "IV",
-    "validityEnd": "2026-12-06T01:15:00Z",
-    "validityStart": "2026-12-05T01:15:00Z"
+    "validityEnd": "2026-12-06T09:00:00Z",
+    "validityStart": "2026-12-05T09:00:00Z"
   },
   "serviceType": "FULL",
   "staticData": {
@@ -3010,6 +3151,11 @@
                   "link": false,
                   "referenceId": "63928533145859553",
                   "structureType": "REFERENCE"
+                },
+                {
+                  "link": false,
+                  "referenceId": "63932045724715441",
+                  "structureType": "REFERENCE"
                 }
               ],
               "staticDataId": "63638525762145174",
@@ -3067,6 +3213,11 @@
                   "link": false,
                   "referenceId": "63923080571984801",
                   "structureType": "REFERENCE"
+                },
+                {
+                  "link": false,
+                  "referenceId": "63932053842625777",
+                  "structureType": "REFERENCE"
                 }
               ],
               "staticDataId": "63544203142761216",
@@ -3088,6 +3239,11 @@
                 {
                   "link": false,
                   "referenceId": "63931194538300833",
+                  "structureType": "REFERENCE"
+                },
+                {
+                  "link": false,
+                  "referenceId": "63932044805701489",
                   "structureType": "REFERENCE"
                 }
               ],
@@ -3186,7 +3342,7 @@
                 },
                 {
                   "link": false,
-                  "referenceId": "63932013386909617",
+                  "referenceId": "63932056987887345",
                   "structureType": "REFERENCE"
                 }
               ],
@@ -3238,7 +3394,7 @@
                 },
                 {
                   "link": false,
-                  "referenceId": "63932017838257745",
+                  "referenceId": "63932037271518641",
                   "structureType": "REFERENCE"
                 }
               ],
