@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-16T22:30:00.421Z",
+  "createdAt": "2026-12-17T02:45:00.463Z",
   "dynamicData": {
     "notams": [
       {
@@ -1049,6 +1049,40 @@
         }
       },
       {
+        "id": "63931797780710337",
+        "levels": {
+          "lower": "SFC",
+          "upper": "2200FT AMSL"
+        },
+        "locations": [
+          "EETT"
+        ],
+        "notamId": {
+          "number": 3507,
+          "series": "A",
+          "year": 2026
+        },
+        "notamOffice": "EETN",
+        "qualifiers": {
+          "condition": "CA",
+          "fir": "EETT",
+          "lower": 0,
+          "purpose": "BO",
+          "radius": 2,
+          "scope": "W",
+          "subject": "RD",
+          "traffic": "IV",
+          "upper": 22
+        },
+        "schedule": "03-15 18-21 0600-1500",
+        "text": "DANGER AREA EED8 (RUTJA) ACTIVATED FOR FIRING.",
+        "type": "N",
+        "validity": {
+          "end": "2026-12-21T15:00:00Z",
+          "start": "2026-12-03T06:00:00Z"
+        }
+      },
+      {
         "id": "63931795947250289",
         "levels": {
           "lower": "SFC",
@@ -1450,40 +1484,6 @@
           "end": "2027-02-26T12:00:00Z",
           "est": true,
           "start": "2026-11-26T08:05:00Z"
-        }
-      },
-      {
-        "id": "63931198576257169",
-        "levels": {
-          "lower": "SFC",
-          "upper": "1700FT AMSL"
-        },
-        "locations": [
-          "EETN"
-        ],
-        "notamId": {
-          "number": 3441,
-          "series": "A",
-          "year": 2026
-        },
-        "notamOffice": "EETN",
-        "qualifiers": {
-          "condition": "CA",
-          "fir": "EETT",
-          "lower": 0,
-          "purpose": "BO",
-          "radius": 3,
-          "scope": "AW",
-          "subject": "RD",
-          "traffic": "IV",
-          "upper": 17
-        },
-        "schedule": "02 0600-1959, 03 19 0600-1459, 04 0800-1459, 05 0600-1559, 09\r\n0600-1059, 12 0600-1759, 16 1500-1959",
-        "text": "DANGER AREA EED20 (MANNIKU) ACTIVATED. INFO ABOUT ACTIVATION\r\nAVAILABLE FROM +372 503 4102.",
-        "type": "N",
-        "validity": {
-          "end": "2026-12-19T14:59:00Z",
-          "start": "2026-12-02T06:00:00Z"
         }
       },
       {
@@ -2885,45 +2885,9 @@
     ],
     "snowtams": [
       {
-        "aerodrome": "EEKE",
-        "id": "63933029053753201",
-        "number": 228,
-        "remarks": "RWY 05/23 AND APN S CLSD",
-        "runway": [
-          {
-            "adjacentSnowbanks": false,
-            "chemicalTreatment": false,
-            "designator": "17",
-            "driftingSnow": false,
-            "looseSand": false,
-            "thirds": [
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              },
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              },
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              }
-            ],
-            "time": "2026-12-16T14:41:00Z"
-          }
-        ]
-      },
-      {
         "aerodrome": "EETN",
-        "id": "63933049955122177",
-        "number": 1743,
+        "id": "63933071953571457",
+        "number": 1744,
         "runway": [
           {
             "adjacentSnowbanks": false,
@@ -2951,7 +2915,7 @@
                 "depth": "NR"
               }
             ],
-            "time": "2026-12-16T20:30:00Z"
+            "time": "2026-12-17T02:35:00Z"
           }
         ]
       },
@@ -2992,16 +2956,16 @@
       }
     ]
   },
-  "id": "7cb49311-43f6-4640-8404-e09aa7573721",
-  "identifier": "BRIEFING-20261216-102",
+  "id": "8a93805a-9594-428a-a742-4b4864cf38e5",
+  "identifier": "BRIEFING-20261217-12",
   "pibType": "AREA",
   "request": {
     "exclude": [
       {
-        "nof": "EVRA"
+        "nof": "EYVN"
       },
       {
-        "nof": "EYVN"
+        "nof": "EVRA"
       }
     ],
     "limits": {
@@ -3041,8 +3005,8 @@
       "type": "INCLUDE"
     },
     "traffic": "IV",
-    "validityEnd": "2026-12-17T22:30:00Z",
-    "validityStart": "2026-12-16T22:30:00Z"
+    "validityEnd": "2026-12-18T02:45:00Z",
+    "validityStart": "2026-12-17T02:45:00Z"
   },
   "serviceType": "FULL",
   "staticData": {
@@ -3196,11 +3160,6 @@
                   "link": false,
                   "referenceId": "63931106497770897",
                   "structureType": "REFERENCE"
-                },
-                {
-                  "link": false,
-                  "referenceId": "63933029053753201",
-                  "structureType": "REFERENCE"
                 }
               ],
               "staticDataId": "63544203142761216",
@@ -3285,11 +3244,6 @@
                 },
                 {
                   "link": false,
-                  "referenceId": "63931198576257169",
-                  "structureType": "REFERENCE"
-                },
-                {
-                  "link": false,
                   "referenceId": "63925246729044609",
                   "structureType": "REFERENCE"
                 },
@@ -3315,7 +3269,7 @@
                 },
                 {
                   "link": false,
-                  "referenceId": "63933049955122177",
+                  "referenceId": "63933071953571457",
                   "structureType": "REFERENCE"
                 }
               ],
@@ -3524,6 +3478,11 @@
             },
             {
               "link": false,
+              "referenceId": "63931797780710337",
+              "structureType": "REFERENCE"
+            },
+            {
+              "link": false,
               "referenceId": "63931795947250289",
               "structureType": "REFERENCE"
             },
@@ -3565,11 +3524,6 @@
             {
               "link": false,
               "referenceId": "63931281390361057",
-              "structureType": "REFERENCE"
-            },
-            {
-              "link": true,
-              "referenceId": "63931198576257169",
               "structureType": "REFERENCE"
             },
             {
