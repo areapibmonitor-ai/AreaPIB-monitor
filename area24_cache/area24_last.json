@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-17T16:00:00.417Z",
+  "createdAt": "2026-12-17T20:30:00.465Z",
   "dynamicData": {
     "notams": [
       {
@@ -2780,41 +2780,6 @@
     ],
     "snowtams": [
       {
-        "aerodrome": "EEKA",
-        "id": "63933104159227825",
-        "number": 214,
-        "runway": [
-          {
-            "adjacentSnowbanks": false,
-            "chemicalTreatment": false,
-            "designator": "14",
-            "driftingSnow": false,
-            "looseSand": false,
-            "thirds": [
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              },
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              },
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              }
-            ],
-            "time": "2026-12-17T11:35:00Z"
-          }
-        ]
-      },
-      {
         "aerodrome": "EEKE",
         "id": "63933117080068305",
         "number": 230,
@@ -2922,8 +2887,8 @@
       }
     ]
   },
-  "id": "3b392f85-1ae7-4e3b-8c3a-5cfc95c4bf78",
-  "identifier": "BRIEFING-20261217-76",
+  "id": "2f5c4217-bd4b-4f52-9cc4-4f02fddeeb25",
+  "identifier": "BRIEFING-20261217-94",
   "pibType": "AREA",
   "request": {
     "exclude": [
@@ -2971,8 +2936,8 @@
       "type": "INCLUDE"
     },
     "traffic": "IV",
-    "validityEnd": "2026-12-18T16:00:00Z",
-    "validityStart": "2026-12-17T16:00:00Z"
+    "validityEnd": "2026-12-18T20:30:00Z",
+    "validityStart": "2026-12-17T20:30:00Z"
   },
   "serviceType": "FULL",
   "staticData": {
@@ -3093,11 +3058,6 @@
                 {
                   "link": false,
                   "referenceId": "63928533145859553",
-                  "structureType": "REFERENCE"
-                },
-                {
-                  "link": false,
-                  "referenceId": "63933104159227825",
                   "structureType": "REFERENCE"
                 }
               ],
