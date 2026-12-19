@@ -1,7 +1,37 @@
 {
-  "createdAt": "2026-12-18T20:45:00.416Z",
+  "createdAt": "2026-12-19T00:15:04.683Z",
   "dynamicData": {
     "notams": [
+      {
+        "id": "63933223578100513",
+        "locations": [
+          "EETN"
+        ],
+        "notamId": {
+          "number": 3672,
+          "series": "A",
+          "year": 2026
+        },
+        "notamOffice": "EETN",
+        "qualifiers": {
+          "condition": "AS",
+          "fir": "EETT",
+          "lower": 0,
+          "purpose": "NBO",
+          "radius": 5,
+          "scope": "A",
+          "subject": "IL",
+          "traffic": "I",
+          "upper": 999
+        },
+        "text": "ILS LOC RWY 08 U/S.",
+        "type": "N",
+        "validity": {
+          "end": "2026-12-19T23:59:00Z",
+          "est": true,
+          "start": "2026-12-18T20:45:00Z"
+        }
+      },
       {
         "id": "63933189854734049",
         "levels": {
@@ -1712,41 +1742,6 @@
         }
       },
       {
-        "id": "63931104760374801",
-        "levels": {
-          "lower": "SFC",
-          "upper": "9000FT AMSL"
-        },
-        "locations": [
-          "EETT"
-        ],
-        "notamId": {
-          "number": 3423,
-          "series": "A",
-          "year": 2026
-        },
-        "notamOffice": "EETN",
-        "qualifiers": {
-          "condition": "CA",
-          "coordinate": "5748N02648E",
-          "fir": "EETT",
-          "lower": 0,
-          "purpose": "BO",
-          "radius": 6,
-          "scope": "W",
-          "subject": "RR",
-          "traffic": "IV",
-          "upper": 90
-        },
-        "schedule": "01-04 07-11 0600-1500, 14-18 0600-2200",
-        "text": "TEMPORARY RESTRICTED AREA EER26193UA ESTABLISHED FOR UNMANNED\r\nAIRCRAFT SYSTEM ACTIVITIES WITHIN: CIRCLE OF 9KM RADIUS CENTERED ON\r\n574807N 0264810E. PERMISSION FOR ENTERING THE AREA SHALL BE OBTAINED\r\nFROM TEL +372 5697 9444 OR +372 5690 4027.",
-        "type": "N",
-        "validity": {
-          "end": "2026-12-18T22:00:00Z",
-          "start": "2026-12-01T06:00:00Z"
-        }
-      },
-      {
         "id": "63931039338539409",
         "locations": [
           "EETU"
@@ -1947,41 +1942,6 @@
           "end": "2027-02-13T23:59:00Z",
           "est": true,
           "start": "2026-11-13T09:50:00Z"
-        }
-      },
-      {
-        "id": "63929828166111601",
-        "levels": {
-          "lower": "SFC",
-          "upper": "4000FT AMSL"
-        },
-        "locations": [
-          "EETT"
-        ],
-        "notamId": {
-          "number": 3307,
-          "series": "A",
-          "year": 2026
-        },
-        "notamOffice": "EETN",
-        "qualifiers": {
-          "condition": "CA",
-          "coordinate": "5749N02717E",
-          "fir": "EETT",
-          "lower": 0,
-          "purpose": "BO",
-          "radius": 4,
-          "scope": "W",
-          "subject": "RR",
-          "traffic": "IV",
-          "upper": 40
-        },
-        "schedule": "01-04 07-11 14-18 21-23 28-31 0600-1500",
-        "text": "TEMPORARY RESTRICTED AREA EER2575UAS ESTABLISHED FOR UNMANNED\r\nAIRCRAFT SYSTEM ACTIVITIES WITHIN: CIRCLE OF 6.5KM RADIUS CENTERED ON\r\n574900N 0271700E. PERMISSION FOR ENTERING THE AREA SHALL BE OBTAINED\r\nFROM TEL +372 554 6558 OR +372 5395 2654.",
-        "type": "N",
-        "validity": {
-          "end": "2026-12-31T15:00:00Z",
-          "start": "2026-12-01T06:00:00Z"
         }
       },
       {
@@ -2472,108 +2432,9 @@
     ],
     "snowtams": [
       {
-        "aerodrome": "EEKE",
-        "id": "63933195947497505",
-        "number": 232,
-        "remarks": "APN S CLSD. RWY 05/23 CLOSED",
-        "runway": [
-          {
-            "adjacentSnowbanks": false,
-            "chemicalTreatment": false,
-            "designator": "05",
-            "driftingSnow": false,
-            "looseSand": false,
-            "thirds": [
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              },
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              },
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              }
-            ],
-            "time": "2026-12-18T08:42:00Z"
-          },
-          {
-            "adjacentSnowbanks": false,
-            "chemicalTreatment": false,
-            "designator": "17",
-            "driftingSnow": false,
-            "looseSand": false,
-            "thirds": [
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              },
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              },
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              }
-            ],
-            "time": "2026-12-18T13:05:00Z"
-          }
-        ]
-      },
-      {
-        "aerodrome": "EEPU",
-        "id": "63933198510297985",
-        "number": 389,
-        "runway": [
-          {
-            "adjacentSnowbanks": false,
-            "chemicalTreatment": false,
-            "designator": "03",
-            "driftingSnow": false,
-            "looseSand": false,
-            "thirds": [
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              },
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              },
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              }
-            ],
-            "time": "2026-12-18T13:48:00Z"
-          }
-        ]
-      },
-      {
         "aerodrome": "EETN",
-        "id": "63933201917603089",
-        "number": 1750,
+        "id": "63933223509960497",
+        "number": 1751,
         "runway": [
           {
             "adjacentSnowbanks": false,
@@ -2601,7 +2462,7 @@
                 "depth": "NR"
               }
             ],
-            "time": "2026-12-18T14:45:00Z"
+            "time": "2026-12-18T20:44:00Z"
           }
         ]
       },
@@ -2642,16 +2503,16 @@
       }
     ]
   },
-  "id": "21c4fb5b-905f-45c0-a56c-f9a17c1b316b",
-  "identifier": "BRIEFING-20261218-95",
+  "id": "4b97a1de-53e4-4623-a050-4b4d70f9e756",
+  "identifier": "BRIEFING-20261219-2",
   "pibType": "AREA",
   "request": {
     "exclude": [
       {
-        "nof": "EVRA"
+        "nof": "EYVN"
       },
       {
-        "nof": "EYVN"
+        "nof": "EVRA"
       }
     ],
     "limits": {
@@ -2691,8 +2552,8 @@
       "type": "INCLUDE"
     },
     "traffic": "IV",
-    "validityEnd": "2026-12-19T20:45:00Z",
-    "validityStart": "2026-12-18T20:45:00Z"
+    "validityEnd": "2026-12-20T00:15:00Z",
+    "validityStart": "2026-12-19T00:15:00Z"
   },
   "serviceType": "FULL",
   "staticData": {
@@ -2846,11 +2707,6 @@
                   "link": false,
                   "referenceId": "63931106497770897",
                   "structureType": "REFERENCE"
-                },
-                {
-                  "link": false,
-                  "referenceId": "63933195947497505",
-                  "structureType": "REFERENCE"
                 }
               ],
               "staticDataId": "63544203142761216",
@@ -2872,11 +2728,6 @@
                 {
                   "link": false,
                   "referenceId": "63931194538300833",
-                  "structureType": "REFERENCE"
-                },
-                {
-                  "link": false,
-                  "referenceId": "63933198510297985",
                   "structureType": "REFERENCE"
                 }
               ],
@@ -2903,6 +2754,11 @@
             },
             {
               "content": [
+                {
+                  "link": false,
+                  "referenceId": "63933223578100513",
+                  "structureType": "REFERENCE"
+                },
                 {
                   "link": false,
                   "referenceId": "63933189854734049",
@@ -2965,7 +2821,7 @@
                 },
                 {
                   "link": false,
-                  "referenceId": "63933201917603089",
+                  "referenceId": "63933223509960497",
                   "structureType": "REFERENCE"
                 }
               ],
@@ -3219,22 +3075,12 @@
             },
             {
               "link": false,
-              "referenceId": "63931104760374801",
-              "structureType": "REFERENCE"
-            },
-            {
-              "link": false,
               "referenceId": "63931025895120033",
               "structureType": "REFERENCE"
             },
             {
               "link": false,
               "referenceId": "63931025796066865",
-              "structureType": "REFERENCE"
-            },
-            {
-              "link": false,
-              "referenceId": "63929828166111601",
               "structureType": "REFERENCE"
             },
             {
