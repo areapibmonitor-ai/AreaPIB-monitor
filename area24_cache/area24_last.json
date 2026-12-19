@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-19T19:30:00.621Z",
+  "createdAt": "2026-12-19T22:30:00.46Z",
   "dynamicData": {
     "notams": [
       {
@@ -34,40 +34,6 @@
         "validity": {
           "end": "2026-12-23T14:00:00Z",
           "start": "2026-12-19T13:57:00Z"
-        }
-      },
-      {
-        "id": "63933189854734049",
-        "levels": {
-          "lower": "SFC",
-          "upper": "FL450"
-        },
-        "locations": [
-          "EETN"
-        ],
-        "notamId": {
-          "number": 3667,
-          "series": "A",
-          "year": 2026
-        },
-        "notamOffice": "EETN",
-        "qualifiers": {
-          "condition": "LW",
-          "coordinate": "5930N02450E",
-          "fir": "EETT",
-          "lower": 0,
-          "purpose": "M",
-          "radius": 16,
-          "scope": "AW",
-          "subject": "WO",
-          "traffic": "IV",
-          "upper": 450
-        },
-        "text": "LIGHTSHOW (VIIMSI) WILL TAKE PLACE WITHIN: CIRCLE OF 15NM RADIUS\r\nCENTERED ON 593007.30N 0244954.10E. LASER BEAMS MAY CAUSE BLINDNESS\r\nUNTIL 3.5 NM AND FL110 IN HORIZONTAL SECTOR FROM 005 DEG CLOCKWISE TO\r\n070 DEG WITHIN VERTICAL SECTOR FROM SFC TO 30 DEG AND UNTIL 2.5 NM\r\nAND FL80 IN HORIZONTAL SECTOR FROM 170 DEG CLOCKWISE TO 250 DEG\r\nWITHIN VERTICAL SECTOR FROM SFC TO 30 DEG. IN SAME SECTORS\r\nFLASHBLINDNESS AND COCKPIT ILLUMINATION MAY OCCUR UNTIL 15 NM AND\r\nFL450.",
-        "type": "N",
-        "validity": {
-          "end": "2026-12-19T21:00:00Z",
-          "start": "2026-12-19T14:00:00Z"
         }
       },
       {
@@ -2368,44 +2334,9 @@
     ],
     "snowtams": [
       {
-        "aerodrome": "EEPU",
-        "id": "63933284859579745",
-        "number": 391,
-        "runway": [
-          {
-            "adjacentSnowbanks": false,
-            "chemicalTreatment": false,
-            "designator": "03",
-            "driftingSnow": false,
-            "looseSand": false,
-            "thirds": [
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              },
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              },
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              }
-            ],
-            "time": "2026-12-19T13:47:00Z"
-          }
-        ]
-      },
-      {
         "aerodrome": "EETN",
-        "id": "63933301218196433",
-        "number": 1754,
+        "id": "63933309605462865",
+        "number": 1755,
         "runway": [
           {
             "adjacentSnowbanks": false,
@@ -2433,14 +2364,14 @@
                 "depth": "NR"
               }
             ],
-            "time": "2026-12-19T18:20:00Z"
+            "time": "2026-12-19T20:39:00Z"
           }
         ]
       }
     ]
   },
-  "id": "b94c76d2-b41d-45a4-94d8-ff0e014887a9",
-  "identifier": "BRIEFING-20261219-90",
+  "id": "7549c254-ab21-40a3-8070-0b3fe41ee516",
+  "identifier": "BRIEFING-20261219-102",
   "pibType": "AREA",
   "request": {
     "exclude": [
@@ -2488,8 +2419,8 @@
       "type": "INCLUDE"
     },
     "traffic": "IV",
-    "validityEnd": "2026-12-20T19:30:00Z",
-    "validityStart": "2026-12-19T19:30:00Z"
+    "validityEnd": "2026-12-20T22:30:00Z",
+    "validityStart": "2026-12-19T22:30:00Z"
   },
   "serviceType": "FULL",
   "staticData": {
@@ -2670,11 +2601,6 @@
                   "link": false,
                   "referenceId": "63931194538300833",
                   "structureType": "REFERENCE"
-                },
-                {
-                  "link": false,
-                  "referenceId": "63933284859579745",
-                  "structureType": "REFERENCE"
                 }
               ],
               "staticDataId": "63638525762145429",
@@ -2703,11 +2629,6 @@
                 {
                   "link": false,
                   "referenceId": "63933285503609857",
-                  "structureType": "REFERENCE"
-                },
-                {
-                  "link": false,
-                  "referenceId": "63933189854734049",
                   "structureType": "REFERENCE"
                 },
                 {
@@ -2762,7 +2683,7 @@
                 },
                 {
                   "link": false,
-                  "referenceId": "63933301218196433",
+                  "referenceId": "63933309605462865",
                   "structureType": "REFERENCE"
                 }
               ],
@@ -2869,11 +2790,6 @@
         },
         {
           "content": [
-            {
-              "link": true,
-              "referenceId": "63933189854734049",
-              "structureType": "REFERENCE"
-            },
             {
               "link": false,
               "referenceId": "63933121916930561",
