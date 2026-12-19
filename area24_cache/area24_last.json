@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-19T15:45:00.436Z",
+  "createdAt": "2026-12-19T19:30:00.621Z",
   "dynamicData": {
     "notams": [
       {
@@ -822,40 +822,6 @@
         }
       },
       {
-        "id": "63932511069666433",
-        "levels": {
-          "lower": "SFC",
-          "upper": "7000FT AMSL"
-        },
-        "locations": [
-          "EETT"
-        ],
-        "notamId": {
-          "number": 3577,
-          "series": "A",
-          "year": 2026
-        },
-        "notamOffice": "EETN",
-        "qualifiers": {
-          "condition": "CA",
-          "fir": "EETT",
-          "lower": 0,
-          "purpose": "BO",
-          "radius": 4,
-          "scope": "W",
-          "subject": "RD",
-          "traffic": "IV",
-          "upper": 92
-        },
-        "schedule": "DAILY 0600-1559",
-        "text": "DANGER AREA EED4 (NURSIPALU 2) ACTIVATED. VERTICAL LIMITS CHANGED\r\nDURING ACTIVATION. INFO ABOUT ACTIVATION AVAILABLE FROM +372 507\r\n2683.",
-        "type": "N",
-        "validity": {
-          "end": "2026-12-19T15:59:00Z",
-          "start": "2026-12-17T06:00:00Z"
-        }
-      },
-      {
         "id": "63932508093448097",
         "locations": [
           "EEKE"
@@ -1320,40 +1286,6 @@
         "validity": {
           "end": "2026-12-30T02:59:00Z",
           "start": "2026-11-26T11:12:00Z"
-        }
-      },
-      {
-        "id": "63931280441712001",
-        "levels": {
-          "lower": "SFC",
-          "upper": "2300FT AMSL"
-        },
-        "locations": [
-          "EETT"
-        ],
-        "notamId": {
-          "number": 3450,
-          "series": "A",
-          "year": 2026
-        },
-        "notamOffice": "EETN",
-        "qualifiers": {
-          "condition": "CA",
-          "fir": "EETT",
-          "lower": 0,
-          "purpose": "BO",
-          "radius": 2,
-          "scope": "W",
-          "subject": "RD",
-          "traffic": "IV",
-          "upper": 23
-        },
-        "schedule": "04 0600-2359, 05 H24, 06 0000-1500, 12 0600-2100, 19 0600-1800",
-        "text": "DANGER AREA EED11 (METSNIKU) ACTIVATED.",
-        "type": "N",
-        "validity": {
-          "end": "2026-12-19T18:00:00Z",
-          "start": "2026-12-04T06:00:00Z"
         }
       },
       {
@@ -2472,8 +2404,8 @@
       },
       {
         "aerodrome": "EETN",
-        "id": "63933266666164401",
-        "number": 1753,
+        "id": "63933301218196433",
+        "number": 1754,
         "runway": [
           {
             "adjacentSnowbanks": false,
@@ -2501,22 +2433,22 @@
                 "depth": "NR"
               }
             ],
-            "time": "2026-12-19T08:44:00Z"
+            "time": "2026-12-19T18:20:00Z"
           }
         ]
       }
     ]
   },
-  "id": "f9b53559-eef6-40cf-8b02-8dbe27df1fde",
-  "identifier": "BRIEFING-20261219-75",
+  "id": "b94c76d2-b41d-45a4-94d8-ff0e014887a9",
+  "identifier": "BRIEFING-20261219-90",
   "pibType": "AREA",
   "request": {
     "exclude": [
       {
-        "nof": "EYVN"
+        "nof": "EVRA"
       },
       {
-        "nof": "EVRA"
+        "nof": "EYVN"
       }
     ],
     "limits": {
@@ -2556,8 +2488,8 @@
       "type": "INCLUDE"
     },
     "traffic": "IV",
-    "validityEnd": "2026-12-20T15:45:00Z",
-    "validityStart": "2026-12-19T15:45:00Z"
+    "validityEnd": "2026-12-20T19:30:00Z",
+    "validityStart": "2026-12-19T19:30:00Z"
   },
   "serviceType": "FULL",
   "staticData": {
@@ -2830,7 +2762,7 @@
                 },
                 {
                   "link": false,
-                  "referenceId": "63933266666164401",
+                  "referenceId": "63933301218196433",
                   "structureType": "REFERENCE"
                 }
               ],
@@ -2993,11 +2925,6 @@
               "structureType": "REFERENCE"
             },
             {
-              "link": false,
-              "referenceId": "63932511069666433",
-              "structureType": "REFERENCE"
-            },
-            {
               "link": true,
               "referenceId": "63932486352602001",
               "structureType": "REFERENCE"
@@ -3030,11 +2957,6 @@
             {
               "link": true,
               "referenceId": "63931288312736657",
-              "structureType": "REFERENCE"
-            },
-            {
-              "link": false,
-              "referenceId": "63931280441712001",
               "structureType": "REFERENCE"
             },
             {
