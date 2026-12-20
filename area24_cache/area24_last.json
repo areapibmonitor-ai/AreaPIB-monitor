@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-19T22:30:00.46Z",
+  "createdAt": "2026-12-20T01:15:00.41Z",
   "dynamicData": {
     "notams": [
       {
@@ -788,6 +788,40 @@
         }
       },
       {
+        "id": "63932510216606881",
+        "levels": {
+          "lower": "SFC",
+          "upper": "4400FT AMSL"
+        },
+        "locations": [
+          "EETT"
+        ],
+        "notamId": {
+          "number": 3575,
+          "series": "A",
+          "year": 2026
+        },
+        "notamOffice": "EETN",
+        "qualifiers": {
+          "condition": "CA",
+          "fir": "EETT",
+          "lower": 0,
+          "purpose": "BO",
+          "radius": 7,
+          "scope": "W",
+          "subject": "RD",
+          "traffic": "IV",
+          "upper": 147
+        },
+        "schedule": "16 21 0600-2359, 17 0000-0559, 22 0000-1459",
+        "text": "DANGER AREA EED14 (TAPA 2) ACTIVATED. VERTICAL LIMITS CHANGED\r\nDURING ACTIVATION. INFO ABOUT ACTIVATION AVAILABLE FROM +372 5326\r\n4560.",
+        "type": "N",
+        "validity": {
+          "end": "2026-12-22T14:59:00Z",
+          "start": "2026-12-16T06:00:00Z"
+        }
+      },
+      {
         "id": "63932508093448097",
         "locations": [
           "EEKE"
@@ -1115,40 +1149,6 @@
         "validity": {
           "end": "2027-02-28T23:59:00Z",
           "start": "2026-12-01T00:00:00Z"
-        }
-      },
-      {
-        "id": "63931378929893185",
-        "levels": {
-          "lower": "SFC",
-          "upper": "2100FT AMSL"
-        },
-        "locations": [
-          "EEEI"
-        ],
-        "notamId": {
-          "number": 3480,
-          "series": "A",
-          "year": 2026
-        },
-        "notamOffice": "EETN",
-        "qualifiers": {
-          "condition": "CA",
-          "fir": "EETT",
-          "lower": 0,
-          "purpose": "BO",
-          "radius": 3,
-          "scope": "AW",
-          "subject": "RD",
-          "traffic": "IV",
-          "upper": 21
-        },
-        "schedule": "05 0600-2359, 06 0000-1759, 09 14 22 0700-1359, 10 0600-1559,\r\n15-17 19 0600-1459, 18 0800-1259, 23 0700-1159",
-        "text": "DANGER AREA EED16 (KLOOGA 1) ACTIVATED. INFO ABOUT ACTIVATION\r\nAVAILABLE FROM +372 5332 6746.",
-        "type": "N",
-        "validity": {
-          "end": "2026-12-23T11:59:00Z",
-          "start": "2026-12-05T06:00:00Z"
         }
       },
       {
@@ -1847,6 +1847,41 @@
         }
       },
       {
+        "id": "63929828166111601",
+        "levels": {
+          "lower": "SFC",
+          "upper": "4000FT AMSL"
+        },
+        "locations": [
+          "EETT"
+        ],
+        "notamId": {
+          "number": 3307,
+          "series": "A",
+          "year": 2026
+        },
+        "notamOffice": "EETN",
+        "qualifiers": {
+          "condition": "CA",
+          "coordinate": "5749N02717E",
+          "fir": "EETT",
+          "lower": 0,
+          "purpose": "BO",
+          "radius": 4,
+          "scope": "W",
+          "subject": "RR",
+          "traffic": "IV",
+          "upper": 40
+        },
+        "schedule": "01-04 07-11 14-18 21-23 28-31 0600-1500",
+        "text": "TEMPORARY RESTRICTED AREA EER2575UAS ESTABLISHED FOR UNMANNED\r\nAIRCRAFT SYSTEM ACTIVITIES WITHIN: CIRCLE OF 6.5KM RADIUS CENTERED ON\r\n574900N 0271700E. PERMISSION FOR ENTERING THE AREA SHALL BE OBTAINED\r\nFROM TEL +372 554 6558 OR +372 5395 2654.",
+        "type": "N",
+        "validity": {
+          "end": "2026-12-31T15:00:00Z",
+          "start": "2026-12-01T06:00:00Z"
+        }
+      },
+      {
         "id": "63929672589093329",
         "levels": {
           "lower": "SFC",
@@ -2370,16 +2405,16 @@
       }
     ]
   },
-  "id": "7549c254-ab21-40a3-8070-0b3fe41ee516",
-  "identifier": "BRIEFING-20261219-102",
+  "id": "2d9148de-b2dd-4054-8a1e-31ab925206f7",
+  "identifier": "BRIEFING-20261220-6",
   "pibType": "AREA",
   "request": {
     "exclude": [
       {
-        "nof": "EVRA"
+        "nof": "EYVN"
       },
       {
-        "nof": "EYVN"
+        "nof": "EVRA"
       }
     ],
     "limits": {
@@ -2419,8 +2454,8 @@
       "type": "INCLUDE"
     },
     "traffic": "IV",
-    "validityEnd": "2026-12-20T22:30:00Z",
-    "validityStart": "2026-12-19T22:30:00Z"
+    "validityEnd": "2026-12-21T01:15:00Z",
+    "validityStart": "2026-12-20T01:15:00Z"
   },
   "serviceType": "FULL",
   "staticData": {
@@ -2509,11 +2544,6 @@
                 {
                   "link": false,
                   "referenceId": "63931892781319457",
-                  "structureType": "REFERENCE"
-                },
-                {
-                  "link": false,
-                  "referenceId": "63931378929893185",
                   "structureType": "REFERENCE"
                 },
                 {
@@ -2841,6 +2871,11 @@
               "structureType": "REFERENCE"
             },
             {
+              "link": false,
+              "referenceId": "63932510216606881",
+              "structureType": "REFERENCE"
+            },
+            {
               "link": true,
               "referenceId": "63932486352602001",
               "structureType": "REFERENCE"
@@ -2853,11 +2888,6 @@
             {
               "link": false,
               "referenceId": "63931797780710337",
-              "structureType": "REFERENCE"
-            },
-            {
-              "link": true,
-              "referenceId": "63931378929893185",
               "structureType": "REFERENCE"
             },
             {
@@ -2923,6 +2953,11 @@
             {
               "link": false,
               "referenceId": "63931025796066865",
+              "structureType": "REFERENCE"
+            },
+            {
+              "link": false,
+              "referenceId": "63929828166111601",
               "structureType": "REFERENCE"
             },
             {
