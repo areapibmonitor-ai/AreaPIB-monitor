@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-20T21:15:00.412Z",
+  "createdAt": "2026-12-21T00:30:00.397Z",
   "dynamicData": {
     "notams": [
       {
@@ -618,40 +618,6 @@
         }
       },
       {
-        "id": "63933046263773809",
-        "levels": {
-          "lower": "SFC",
-          "upper": "3200FT AMSL"
-        },
-        "locations": [
-          "EETT"
-        ],
-        "notamId": {
-          "number": 3630,
-          "series": "A",
-          "year": 2026
-        },
-        "notamOffice": "EETN",
-        "qualifiers": {
-          "condition": "CA",
-          "fir": "EETT",
-          "lower": 0,
-          "purpose": "BO",
-          "radius": 2,
-          "scope": "W",
-          "subject": "RD",
-          "traffic": "IV",
-          "upper": 32
-        },
-        "schedule": "17-20 0600-2200",
-        "text": "DANGER AREA EED36 (EIVERE) ACTIVATED FOR FIRING. INFO ABOUT ACT\r\nFROM TEL +372 5355 7238.",
-        "type": "N",
-        "validity": {
-          "end": "2026-12-20T22:00:00Z",
-          "start": "2026-12-17T06:00:00Z"
-        }
-      },
-      {
         "id": "63932926877439521",
         "locations": [
           "EETN"
@@ -1150,16 +1116,16 @@
         }
       },
       {
-        "id": "63931364270212257",
+        "id": "63931378929893185",
         "levels": {
           "lower": "SFC",
           "upper": "2100FT AMSL"
         },
         "locations": [
-          "EETT"
+          "EEEI"
         ],
         "notamId": {
-          "number": 3473,
+          "number": 3480,
           "series": "A",
           "year": 2026
         },
@@ -1169,18 +1135,18 @@
           "fir": "EETT",
           "lower": 0,
           "purpose": "BO",
-          "radius": 2,
-          "scope": "W",
+          "radius": 3,
+          "scope": "AW",
           "subject": "RD",
           "traffic": "IV",
           "upper": 21
         },
-        "schedule": "02-13 16-20 23-27 30-31 0800-1800",
-        "text": "DANGER AREA EED5 (KILTSI) ACTIVATED FOR MILITARY EXERCISE.",
+        "schedule": "05 0600-2359, 06 0000-1759, 09 14 22 0700-1359, 10 0600-1559,\r\n15-17 19 0600-1459, 18 0800-1259, 23 0700-1159",
+        "text": "DANGER AREA EED16 (KLOOGA 1) ACTIVATED. INFO ABOUT ACTIVATION\r\nAVAILABLE FROM +372 5332 6746.",
         "type": "N",
         "validity": {
-          "end": "2026-12-31T18:00:00Z",
-          "start": "2026-12-02T08:00:00Z"
+          "end": "2026-12-23T11:59:00Z",
+          "start": "2026-12-05T06:00:00Z"
         }
       },
       {
@@ -2402,41 +2368,6 @@
         ]
       },
       {
-        "aerodrome": "EEPU",
-        "id": "63933371852878609",
-        "number": 393,
-        "runway": [
-          {
-            "adjacentSnowbanks": false,
-            "chemicalTreatment": false,
-            "designator": "03",
-            "driftingSnow": false,
-            "looseSand": false,
-            "thirds": [
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              },
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              },
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              }
-            ],
-            "time": "2026-12-20T13:57:00Z"
-          }
-        ]
-      },
-      {
         "aerodrome": "EETN",
         "id": "63933396417192225",
         "number": 1759,
@@ -2470,19 +2401,54 @@
             "time": "2026-12-20T20:46:00Z"
           }
         ]
+      },
+      {
+        "aerodrome": "EETU",
+        "id": "63933403832076673",
+        "number": 945,
+        "runway": [
+          {
+            "adjacentSnowbanks": false,
+            "chemicalTreatment": false,
+            "designator": "08",
+            "driftingSnow": false,
+            "looseSand": false,
+            "thirds": [
+              {
+                "code": 5,
+                "condition": "WET",
+                "coverage": "100",
+                "depth": "NR"
+              },
+              {
+                "code": 5,
+                "condition": "WET",
+                "coverage": "100",
+                "depth": "NR"
+              },
+              {
+                "code": 5,
+                "condition": "WET",
+                "coverage": "100",
+                "depth": "NR"
+              }
+            ],
+            "time": "2026-12-20T22:49:00Z"
+          }
+        ]
       }
     ]
   },
-  "id": "181259ac-5fd6-41e0-ad35-6284a89b5dd4",
-  "identifier": "BRIEFING-20261220-97",
+  "id": "97051db3-cc9b-4beb-b027-7c3c3c8d509e",
+  "identifier": "BRIEFING-20261221-3",
   "pibType": "AREA",
   "request": {
     "exclude": [
       {
-        "nof": "EVRA"
+        "nof": "EYVN"
       },
       {
-        "nof": "EYVN"
+        "nof": "EVRA"
       }
     ],
     "limits": {
@@ -2522,8 +2488,8 @@
       "type": "INCLUDE"
     },
     "traffic": "IV",
-    "validityEnd": "2026-12-21T21:15:00Z",
-    "validityStart": "2026-12-20T21:15:00Z"
+    "validityEnd": "2026-12-22T00:30:00Z",
+    "validityStart": "2026-12-21T00:30:00Z"
   },
   "serviceType": "FULL",
   "staticData": {
@@ -2608,6 +2574,11 @@
                   "link": false,
                   "referenceId": "63932584566623569",
                   "structureType": "REFERENCE"
+                },
+                {
+                  "link": false,
+                  "referenceId": "63931378929893185",
+                  "structureType": "REFERENCE"
                 }
               ],
               "staticDataId": "63638525762132169",
@@ -2683,11 +2654,6 @@
                 {
                   "link": false,
                   "referenceId": "63931194538300833",
-                  "structureType": "REFERENCE"
-                },
-                {
-                  "link": false,
-                  "referenceId": "63933371852878609",
                   "structureType": "REFERENCE"
                 }
               ],
@@ -2820,6 +2786,11 @@
                   "link": false,
                   "referenceId": "63926185613299233",
                   "structureType": "REFERENCE"
+                },
+                {
+                  "link": false,
+                  "referenceId": "63933403832076673",
+                  "structureType": "REFERENCE"
                 }
               ],
               "staticDataId": "63544203142765300",
@@ -2935,11 +2906,6 @@
             },
             {
               "link": false,
-              "referenceId": "63933046263773809",
-              "structureType": "REFERENCE"
-            },
-            {
-              "link": false,
               "referenceId": "63932510216606881",
               "structureType": "REFERENCE"
             },
@@ -2954,8 +2920,8 @@
               "structureType": "REFERENCE"
             },
             {
-              "link": false,
-              "referenceId": "63931364270212257",
+              "link": true,
+              "referenceId": "63931378929893185",
               "structureType": "REFERENCE"
             },
             {
