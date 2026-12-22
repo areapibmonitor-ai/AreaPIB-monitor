@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-22T18:00:00.426Z",
+  "createdAt": "2026-12-22T23:15:00.414Z",
   "dynamicData": {
     "notams": [
       {
@@ -34,40 +34,6 @@
         "validity": {
           "end": "2026-12-25T14:00:00Z",
           "start": "2026-12-22T14:01:00Z"
-        }
-      },
-      {
-        "id": "63933458444630401",
-        "levels": {
-          "lower": "SFC",
-          "upper": "FL390"
-        },
-        "locations": [
-          "EETN"
-        ],
-        "notamId": {
-          "number": 3682,
-          "series": "A",
-          "year": 2026
-        },
-        "notamOffice": "EETN",
-        "qualifiers": {
-          "condition": "LW",
-          "coordinate": "5932N02434E",
-          "fir": "EETT",
-          "lower": 0,
-          "purpose": "M",
-          "radius": 16,
-          "scope": "AW",
-          "subject": "WO",
-          "traffic": "IV",
-          "upper": 390
-        },
-        "text": "LIGHTSHOW (TALLINN) WILL TAKE PLACE WITHIN: 594049.27N 0244039.76E\r\n- COUNTERCLOCKWISE ARC OF 15NM CENTERED ON 592646.10N 0245046.90E -\r\n592407.01N 0242153.05E - 592646.10N 0245046.90E - 594049.27N\r\n0244039.76E. LASER BEAMS MAY CAUSE BLINDNESS UNTIL 3.5NM AND FL90 IN\r\nHORIZONTAL SECTOR FROM 340DEG CLOCKWISE TO 260DEG WITHIN VERTICAL\r\nSECTOR FROM SFC TO 25DEG. IN SAME SECTORS FLASHBLINDNESS AND COCKPIT\r\nILLUMINATION MAY OCCUR UNTIL 15NM AND FL390.",
-        "type": "N",
-        "validity": {
-          "end": "2026-12-22T21:00:00Z",
-          "start": "2026-12-22T14:00:00Z"
         }
       },
       {
@@ -2331,115 +2297,9 @@
     ],
     "snowtams": [
       {
-        "aerodrome": "EEKA",
-        "id": "63933536848683553",
-        "number": 222,
-        "runway": [
-          {
-            "adjacentSnowbanks": false,
-            "chemicalTreatment": false,
-            "designator": "14",
-            "driftingSnow": false,
-            "looseSand": false,
-            "thirds": [
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              },
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              },
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              }
-            ],
-            "time": "2026-12-22T11:47:00Z"
-          }
-        ]
-      },
-      {
-        "aerodrome": "EEKE",
-        "id": "63933539614133409",
-        "number": 239,
-        "remarks": "APN S CLSD. RWY 05/23 CLOSED",
-        "runway": [
-          {
-            "adjacentSnowbanks": false,
-            "chemicalTreatment": false,
-            "designator": "17",
-            "driftingSnow": false,
-            "looseSand": false,
-            "thirds": [
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              },
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              },
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              }
-            ],
-            "time": "2026-12-22T12:30:00Z"
-          }
-        ]
-      },
-      {
-        "aerodrome": "EEPU",
-        "id": "63933543755471665",
-        "number": 397,
-        "runway": [
-          {
-            "adjacentSnowbanks": false,
-            "chemicalTreatment": false,
-            "designator": "03",
-            "driftingSnow": false,
-            "looseSand": false,
-            "thirds": [
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              },
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              },
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              }
-            ],
-            "time": "2026-12-22T13:42:00Z"
-          }
-        ]
-      },
-      {
         "aerodrome": "EETN",
-        "id": "63933549519540209",
-        "number": 1766,
+        "id": "63933569671157937",
+        "number": 1767,
         "runway": [
           {
             "adjacentSnowbanks": false,
@@ -2467,14 +2327,49 @@
                 "depth": "NR"
               }
             ],
-            "time": "2026-12-22T15:18:00Z"
+            "time": "2026-12-22T20:54:00Z"
+          }
+        ]
+      },
+      {
+        "aerodrome": "EETU",
+        "id": "63933566936141057",
+        "number": 951,
+        "runway": [
+          {
+            "adjacentSnowbanks": false,
+            "chemicalTreatment": false,
+            "designator": "08",
+            "driftingSnow": false,
+            "looseSand": false,
+            "thirds": [
+              {
+                "code": 5,
+                "condition": "WET",
+                "coverage": "100",
+                "depth": "NR"
+              },
+              {
+                "code": 5,
+                "condition": "WET",
+                "coverage": "100",
+                "depth": "NR"
+              },
+              {
+                "code": 5,
+                "condition": "WET",
+                "coverage": "100",
+                "depth": "NR"
+              }
+            ],
+            "time": "2026-12-22T20:07:00Z"
           }
         ]
       }
     ]
   },
-  "id": "e1bb3e96-012c-4307-8b82-2c743fcb39d4",
-  "identifier": "BRIEFING-20261222-84",
+  "id": "9bc1e42e-c33a-4730-a359-e301951b00ef",
+  "identifier": "BRIEFING-20261222-105",
   "pibType": "AREA",
   "request": {
     "exclude": [
@@ -2522,8 +2417,8 @@
       "type": "INCLUDE"
     },
     "traffic": "IV",
-    "validityEnd": "2026-12-23T18:00:00Z",
-    "validityStart": "2026-12-22T18:00:00Z"
+    "validityEnd": "2026-12-23T23:15:00Z",
+    "validityStart": "2026-12-22T23:15:00Z"
   },
   "serviceType": "FULL",
   "staticData": {
@@ -2635,11 +2530,6 @@
                   "link": false,
                   "referenceId": "63928533145859553",
                   "structureType": "REFERENCE"
-                },
-                {
-                  "link": false,
-                  "referenceId": "63933536848683553",
-                  "structureType": "REFERENCE"
                 }
               ],
               "staticDataId": "63638525762145174",
@@ -2672,11 +2562,6 @@
                   "link": false,
                   "referenceId": "63931106497770897",
                   "structureType": "REFERENCE"
-                },
-                {
-                  "link": false,
-                  "referenceId": "63933539614133409",
-                  "structureType": "REFERENCE"
                 }
               ],
               "staticDataId": "63544203142761216",
@@ -2693,11 +2578,6 @@
                 {
                   "link": false,
                   "referenceId": "63931194538300833",
-                  "structureType": "REFERENCE"
-                },
-                {
-                  "link": false,
-                  "referenceId": "63933543755471665",
                   "structureType": "REFERENCE"
                 }
               ],
@@ -2727,11 +2607,6 @@
                 {
                   "link": false,
                   "referenceId": "63933544956899073",
-                  "structureType": "REFERENCE"
-                },
-                {
-                  "link": false,
-                  "referenceId": "63933458444630401",
                   "structureType": "REFERENCE"
                 },
                 {
@@ -2786,7 +2661,7 @@
                 },
                 {
                   "link": false,
-                  "referenceId": "63933549519540209",
+                  "referenceId": "63933569671157937",
                   "structureType": "REFERENCE"
                 }
               ],
@@ -2834,6 +2709,11 @@
                 {
                   "link": false,
                   "referenceId": "63928941240012673",
+                  "structureType": "REFERENCE"
+                },
+                {
+                  "link": false,
+                  "referenceId": "63933566936141057",
                   "structureType": "REFERENCE"
                 }
               ],
@@ -2893,11 +2773,6 @@
         },
         {
           "content": [
-            {
-              "link": true,
-              "referenceId": "63933458444630401",
-              "structureType": "REFERENCE"
-            },
             {
               "link": true,
               "referenceId": "63933437833867713",
