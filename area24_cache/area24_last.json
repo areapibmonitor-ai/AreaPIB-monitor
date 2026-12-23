@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-22T23:15:00.414Z",
+  "createdAt": "2026-12-23T03:15:00.459Z",
   "dynamicData": {
     "notams": [
       {
@@ -887,40 +887,6 @@
         "validity": {
           "end": "2026-12-31T15:00:00Z",
           "start": "2026-12-10T14:00:00Z"
-        }
-      },
-      {
-        "id": "63932486352602001",
-        "levels": {
-          "lower": "SFC",
-          "upper": "1900FT AMSL"
-        },
-        "locations": [
-          "EETU"
-        ],
-        "notamId": {
-          "number": 3572,
-          "series": "A",
-          "year": 2026
-        },
-        "notamOffice": "EETN",
-        "qualifiers": {
-          "condition": "CA",
-          "fir": "EETT",
-          "lower": 0,
-          "purpose": "BO",
-          "radius": 1,
-          "scope": "AW",
-          "subject": "RD",
-          "traffic": "IV",
-          "upper": 19
-        },
-        "schedule": "11 0600-1159, 14 30 0600-1859, 15-16 0600-1559, 17 21-22 28\r\n1000-1859, 18 0600-1459, 20 0700-1659",
-        "text": "DANGER AREA EED2 (UNIKULA) ACTIVATED. INFO ABOUT ACTIVATION\r\nAVAILABLE FROM: +372 5750 3538. AREA DEACTIVATION IS POSSIBLE BY ATS.",
-        "type": "N",
-        "validity": {
-          "end": "2026-12-30T18:59:00Z",
-          "start": "2026-12-11T06:00:00Z"
         }
       },
       {
@@ -1885,6 +1851,36 @@
         }
       },
       {
+        "id": "63930156400540673",
+        "locations": [
+          "EEKA"
+        ],
+        "notamId": {
+          "number": 3337,
+          "series": "A",
+          "year": 2026
+        },
+        "notamOffice": "EETN",
+        "qualifiers": {
+          "condition": "TT",
+          "coordinate": "5859N02250E",
+          "fir": "EETT",
+          "lower": 0,
+          "purpose": "BO",
+          "radius": 5,
+          "scope": "A",
+          "subject": "FA",
+          "traffic": "IV",
+          "upper": 999
+        },
+        "text": "TRIGGER NOTAM - PERM AIRAC AIP AMDT 11/2026 WEF 24 DEC 2026.\r\n- UPDATED TAXIING INFORMATION AND TWY MARKINGS\r\n- UPDATED APRON S PARKING INFORMATION.",
+        "type": "N",
+        "validity": {
+          "end": "2027-01-06T23:59:00Z",
+          "start": "2026-12-24T00:00:00Z"
+        }
+      },
+      {
         "id": "63929828166111601",
         "levels": {
           "lower": "SFC",
@@ -2298,8 +2294,8 @@
     "snowtams": [
       {
         "aerodrome": "EETN",
-        "id": "63933569671157937",
-        "number": 1767,
+        "id": "63933591915498097",
+        "number": 1768,
         "runway": [
           {
             "adjacentSnowbanks": false,
@@ -2327,14 +2323,14 @@
                 "depth": "NR"
               }
             ],
-            "time": "2026-12-22T20:54:00Z"
+            "time": "2026-12-23T03:04:00Z"
           }
         ]
       },
       {
         "aerodrome": "EETU",
-        "id": "63933566936141057",
-        "number": 951,
+        "id": "63933592350940785",
+        "number": 952,
         "runway": [
           {
             "adjacentSnowbanks": false,
@@ -2362,22 +2358,22 @@
                 "depth": "NR"
               }
             ],
-            "time": "2026-12-22T20:07:00Z"
+            "time": "2026-12-23T03:11:00Z"
           }
         ]
       }
     ]
   },
-  "id": "9bc1e42e-c33a-4730-a359-e301951b00ef",
-  "identifier": "BRIEFING-20261222-105",
+  "id": "ab69dcc5-6f04-4913-ba78-ca166cb36631",
+  "identifier": "BRIEFING-20261223-14",
   "pibType": "AREA",
   "request": {
     "exclude": [
       {
-        "nof": "EVRA"
+        "nof": "EYVN"
       },
       {
-        "nof": "EYVN"
+        "nof": "EVRA"
       }
     ],
     "limits": {
@@ -2417,8 +2413,8 @@
       "type": "INCLUDE"
     },
     "traffic": "IV",
-    "validityEnd": "2026-12-23T23:15:00Z",
-    "validityStart": "2026-12-22T23:15:00Z"
+    "validityEnd": "2026-12-24T03:15:00Z",
+    "validityStart": "2026-12-23T03:15:00Z"
   },
   "serviceType": "FULL",
   "staticData": {
@@ -2516,6 +2512,11 @@
             },
             {
               "content": [
+                {
+                  "link": false,
+                  "referenceId": "63930156400540673",
+                  "structureType": "REFERENCE"
+                },
                 {
                   "link": false,
                   "referenceId": "63928533502865601",
@@ -2661,7 +2662,7 @@
                 },
                 {
                   "link": false,
-                  "referenceId": "63933569671157937",
+                  "referenceId": "63933591915498097",
                   "structureType": "REFERENCE"
                 }
               ],
@@ -2679,11 +2680,6 @@
                 {
                   "link": false,
                   "referenceId": "63932845929119521",
-                  "structureType": "REFERENCE"
-                },
-                {
-                  "link": false,
-                  "referenceId": "63932486352602001",
                   "structureType": "REFERENCE"
                 },
                 {
@@ -2713,7 +2709,7 @@
                 },
                 {
                   "link": false,
-                  "referenceId": "63933566936141057",
+                  "referenceId": "63933592350940785",
                   "structureType": "REFERENCE"
                 }
               ],
@@ -2831,11 +2827,6 @@
             {
               "link": false,
               "referenceId": "63933098999814145",
-              "structureType": "REFERENCE"
-            },
-            {
-              "link": true,
-              "referenceId": "63932486352602001",
               "structureType": "REFERENCE"
             },
             {
