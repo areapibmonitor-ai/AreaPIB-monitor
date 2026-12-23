@@ -41877,3 +41877,24 @@ E)PARNU AFIS OPR HR:
 DEC 24 0600-1000.
 )
 [2026-12-23T10:48:14Z] ERROR: Email sending failed: SMTPServerDisconnected('Connection unexpectedly closed')
+[2026-12-23T17:38:14Z] CHANGE DETECTED in dynamicData.notams
+URL: https://aim.eans.ee/web/notampib/area24.json
+
+Expired NOTAMs:
+- NOTAM A3138/26 expired and was removed from the PIB.
+- NOTAM A3139/26 expired and was removed from the PIB.
+- NOTAM A3140/26 expired and was removed from the PIB.
+- NOTAM A3480/26 expired and was removed from the PIB.
+
+New NOTAMs:
+New NOTAM added:
+(A3697/26 NOTAMN
+A)EEPU B)2612240600 C)2612241430
+E)PARNU AFIS OPR HR:
+DEC 24 0700-1230
+)
+
+
+Other removals:
+- NOTAM A3687/26 was removed from the PIB.
+[2026-12-23T17:38:14Z] ERROR: Email sending failed: SMTPServerDisconnected('Connection unexpectedly closed')
