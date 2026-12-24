@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-24T16:45:00.444Z",
+  "createdAt": "2026-12-24T21:30:04.195Z",
   "dynamicData": {
     "notams": [
       {
@@ -1968,41 +1968,6 @@
     ],
     "snowtams": [
       {
-        "aerodrome": "EEKA",
-        "id": "63933711456888817",
-        "number": 226,
-        "runway": [
-          {
-            "adjacentSnowbanks": false,
-            "chemicalTreatment": false,
-            "designator": "14",
-            "driftingSnow": false,
-            "looseSand": false,
-            "thirds": [
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              },
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              },
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              }
-            ],
-            "time": "2026-12-24T12:17:00Z"
-          }
-        ]
-      },
-      {
         "aerodrome": "EEKE",
         "id": "63933721423337985",
         "number": 244,
@@ -2075,8 +2040,8 @@
       },
       {
         "aerodrome": "EETN",
-        "id": "63933720963377649",
-        "number": 1773,
+        "id": "63933742918105041",
+        "number": 1774,
         "runway": [
           {
             "adjacentSnowbanks": false,
@@ -2104,14 +2069,14 @@
                 "depth": "NR"
               }
             ],
-            "time": "2026-12-24T14:55:00Z"
+            "time": "2026-12-24T21:01:00Z"
           }
         ]
       }
     ]
   },
-  "id": "622bac5a-7885-4675-9871-967dcf49117a",
-  "identifier": "BRIEFING-20261224-79",
+  "id": "6dfb4133-ade3-419c-94d0-13e56d20f6f1",
+  "identifier": "BRIEFING-20261224-98",
   "pibType": "AREA",
   "request": {
     "exclude": [
@@ -2159,8 +2124,8 @@
       "type": "INCLUDE"
     },
     "traffic": "IV",
-    "validityEnd": "2026-12-25T16:45:00Z",
-    "validityStart": "2026-12-24T16:45:00Z"
+    "validityEnd": "2026-12-25T21:30:00Z",
+    "validityStart": "2026-12-24T21:30:00Z"
   },
   "serviceType": "FULL",
   "staticData": {
@@ -2256,11 +2221,6 @@
                 {
                   "link": false,
                   "referenceId": "63930156400540673",
-                  "structureType": "REFERENCE"
-                },
-                {
-                  "link": false,
-                  "referenceId": "63933711456888817",
                   "structureType": "REFERENCE"
                 }
               ],
@@ -2408,7 +2368,7 @@
                 },
                 {
                   "link": false,
-                  "referenceId": "63933720963377649",
+                  "referenceId": "63933742918105041",
                   "structureType": "REFERENCE"
                 }
               ],
