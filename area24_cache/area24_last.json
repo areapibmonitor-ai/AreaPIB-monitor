@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-23T22:15:00.455Z",
+  "createdAt": "2026-12-24T02:45:00.446Z",
   "dynamicData": {
     "notams": [
       {
@@ -1652,41 +1652,6 @@
         }
       },
       {
-        "id": "63931103227912769",
-        "levels": {
-          "lower": "SFC",
-          "upper": "4000FT AMSL"
-        },
-        "locations": [
-          "EETT"
-        ],
-        "notamId": {
-          "number": 3422,
-          "series": "A",
-          "year": 2026
-        },
-        "notamOffice": "EETN",
-        "qualifiers": {
-          "condition": "CA",
-          "coordinate": "5748N02652E",
-          "fir": "EETT",
-          "lower": 0,
-          "purpose": "BO",
-          "radius": 5,
-          "scope": "W",
-          "subject": "RR",
-          "traffic": "IV",
-          "upper": 40
-        },
-        "schedule": "21-23 28-31 0600-1500",
-        "text": "TEMPORARY RESTRICTED AREA EER2589UAS ESTABLISHED FOR UNMANNED\r\nAIRCRAFT SYSTEM ACTIVITIES WITHIN: CIRCLE OF 8KM RADIUS CENTERED ON\r\n574817N 0265154E. PERMISSION FOR ENTERING THE AREA SHALL BE OBTAINED\r\nFROM TEL +372 554 6558 OR +372 5395 2654.",
-        "type": "N",
-        "validity": {
-          "end": "2026-12-31T15:00:00Z",
-          "start": "2026-12-21T06:00:00Z"
-        }
-      },
-      {
         "id": "63931039338539409",
         "locations": [
           "EETU"
@@ -1854,40 +1819,6 @@
         }
       },
       {
-        "id": "63930753498779409",
-        "levels": {
-          "lower": "SFC",
-          "upper": "2200FT AMSL"
-        },
-        "locations": [
-          "EETT"
-        ],
-        "notamId": {
-          "number": 3373,
-          "series": "A",
-          "year": 2026
-        },
-        "notamOffice": "EETN",
-        "qualifiers": {
-          "condition": "CA",
-          "fir": "EETT",
-          "lower": 0,
-          "purpose": "BO",
-          "radius": 2,
-          "scope": "W",
-          "subject": "RD",
-          "traffic": "IV",
-          "upper": 22
-        },
-        "schedule": "02-03 09-10 16-17 23 30 0600-1700",
-        "text": "DANGER AREA EED10 (UTSALI) ACTIVATED.",
-        "type": "N",
-        "validity": {
-          "end": "2026-12-30T17:00:00Z",
-          "start": "2026-12-02T06:00:00Z"
-        }
-      },
-      {
         "id": "63930160300643585",
         "locations": [
           "EETT"
@@ -1951,41 +1882,6 @@
         "validity": {
           "end": "2027-01-06T23:59:00Z",
           "start": "2026-12-24T00:00:00Z"
-        }
-      },
-      {
-        "id": "63929828166111601",
-        "levels": {
-          "lower": "SFC",
-          "upper": "4000FT AMSL"
-        },
-        "locations": [
-          "EETT"
-        ],
-        "notamId": {
-          "number": 3307,
-          "series": "A",
-          "year": 2026
-        },
-        "notamOffice": "EETN",
-        "qualifiers": {
-          "condition": "CA",
-          "coordinate": "5749N02717E",
-          "fir": "EETT",
-          "lower": 0,
-          "purpose": "BO",
-          "radius": 4,
-          "scope": "W",
-          "subject": "RR",
-          "traffic": "IV",
-          "upper": 40
-        },
-        "schedule": "01-04 07-11 14-18 21-23 28-31 0600-1500",
-        "text": "TEMPORARY RESTRICTED AREA EER2575UAS ESTABLISHED FOR UNMANNED\r\nAIRCRAFT SYSTEM ACTIVITIES WITHIN: CIRCLE OF 6.5KM RADIUS CENTERED ON\r\n574900N 0271700E. PERMISSION FOR ENTERING THE AREA SHALL BE OBTAINED\r\nFROM TEL +372 554 6558 OR +372 5395 2654.",
-        "type": "N",
-        "validity": {
-          "end": "2026-12-31T15:00:00Z",
-          "start": "2026-12-01T06:00:00Z"
         }
       },
       {
@@ -2244,16 +2140,16 @@
       }
     ]
   },
-  "id": "e3578074-22a6-4584-b0b3-ca78952bc26c",
-  "identifier": "BRIEFING-20261223-101",
+  "id": "bd6ec379-77a8-480d-a183-9b53577f485c",
+  "identifier": "BRIEFING-20261224-12",
   "pibType": "AREA",
   "request": {
     "exclude": [
       {
-        "nof": "EVRA"
+        "nof": "EYVN"
       },
       {
-        "nof": "EYVN"
+        "nof": "EVRA"
       }
     ],
     "limits": {
@@ -2293,8 +2189,8 @@
       "type": "INCLUDE"
     },
     "traffic": "IV",
-    "validityEnd": "2026-12-24T22:15:00Z",
-    "validityStart": "2026-12-23T22:15:00Z"
+    "validityEnd": "2026-12-25T02:45:00Z",
+    "validityStart": "2026-12-24T02:45:00Z"
   },
   "serviceType": "FULL",
   "staticData": {
@@ -2761,27 +2657,12 @@
             },
             {
               "link": false,
-              "referenceId": "63931103227912769",
-              "structureType": "REFERENCE"
-            },
-            {
-              "link": false,
               "referenceId": "63931025895120033",
               "structureType": "REFERENCE"
             },
             {
               "link": false,
               "referenceId": "63931025796066865",
-              "structureType": "REFERENCE"
-            },
-            {
-              "link": false,
-              "referenceId": "63930753498779409",
-              "structureType": "REFERENCE"
-            },
-            {
-              "link": false,
-              "referenceId": "63929828166111601",
               "structureType": "REFERENCE"
             },
             {
