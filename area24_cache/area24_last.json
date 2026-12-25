@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-24T21:30:04.195Z",
+  "createdAt": "2026-12-25T01:45:00.424Z",
   "dynamicData": {
     "notams": [
       {
@@ -1968,77 +1968,6 @@
     ],
     "snowtams": [
       {
-        "aerodrome": "EEKE",
-        "id": "63933721423337985",
-        "number": 244,
-        "remarks": "RWY 05/23 AND APN S CLSD",
-        "runway": [
-          {
-            "adjacentSnowbanks": false,
-            "chemicalTreatment": false,
-            "designator": "17",
-            "driftingSnow": false,
-            "looseSand": false,
-            "thirds": [
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              },
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              },
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              }
-            ],
-            "time": "2026-12-24T15:02:00Z"
-          }
-        ]
-      },
-      {
-        "aerodrome": "EEPU",
-        "id": "63933716393937585",
-        "number": 401,
-        "runway": [
-          {
-            "adjacentSnowbanks": false,
-            "chemicalTreatment": false,
-            "designator": "03",
-            "driftingSnow": false,
-            "looseSand": false,
-            "thirds": [
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              },
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              },
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              }
-            ],
-            "time": "2026-12-24T13:39:00Z"
-          }
-        ]
-      },
-      {
         "aerodrome": "EETN",
         "id": "63933742918105041",
         "number": 1774,
@@ -2075,16 +2004,16 @@
       }
     ]
   },
-  "id": "6dfb4133-ade3-419c-94d0-13e56d20f6f1",
-  "identifier": "BRIEFING-20261224-98",
+  "id": "a4c4d00e-9a00-4c9f-8925-286658fd64af",
+  "identifier": "BRIEFING-20261225-8",
   "pibType": "AREA",
   "request": {
     "exclude": [
       {
-        "nof": "EVRA"
+        "nof": "EYVN"
       },
       {
-        "nof": "EYVN"
+        "nof": "EVRA"
       }
     ],
     "limits": {
@@ -2124,8 +2053,8 @@
       "type": "INCLUDE"
     },
     "traffic": "IV",
-    "validityEnd": "2026-12-25T21:30:00Z",
-    "validityStart": "2026-12-24T21:30:00Z"
+    "validityEnd": "2026-12-26T01:45:00Z",
+    "validityStart": "2026-12-25T01:45:00Z"
   },
   "serviceType": "FULL",
   "staticData": {
@@ -2254,11 +2183,6 @@
                   "link": false,
                   "referenceId": "63931106497770897",
                   "structureType": "REFERENCE"
-                },
-                {
-                  "link": false,
-                  "referenceId": "63933721423337985",
-                  "structureType": "REFERENCE"
                 }
               ],
               "staticDataId": "63544203142761216",
@@ -2280,11 +2204,6 @@
                 {
                   "link": false,
                   "referenceId": "63931194538300833",
-                  "structureType": "REFERENCE"
-                },
-                {
-                  "link": false,
-                  "referenceId": "63933716393937585",
                   "structureType": "REFERENCE"
                 }
               ],
