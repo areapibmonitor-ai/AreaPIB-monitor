@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-25T16:15:00.457Z",
+  "createdAt": "2026-12-25T21:30:00.425Z",
   "dynamicData": {
     "notams": [
       {
@@ -2006,8 +2006,8 @@
       },
       {
         "aerodrome": "EETN",
-        "id": "63933807854364625",
-        "number": 1777,
+        "id": "63933830234616305",
+        "number": 1778,
         "runway": [
           {
             "adjacentSnowbanks": false,
@@ -2035,49 +2035,14 @@
                 "depth": "NR"
               }
             ],
-            "time": "2026-12-25T15:04:00Z"
-          }
-        ]
-      },
-      {
-        "aerodrome": "EETU",
-        "id": "63933790522718305",
-        "number": 955,
-        "runway": [
-          {
-            "adjacentSnowbanks": false,
-            "chemicalTreatment": false,
-            "designator": "08",
-            "driftingSnow": false,
-            "looseSand": false,
-            "thirds": [
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              },
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              },
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              }
-            ],
-            "time": "2026-12-25T10:14:00Z"
+            "time": "2026-12-25T21:16:00Z"
           }
         ]
       }
     ]
   },
-  "id": "9b5abfba-3991-412d-aa6e-767b2a414680",
-  "identifier": "BRIEFING-20261225-77",
+  "id": "3aab81d3-07b3-4f74-88b4-05a07e1b5aa0",
+  "identifier": "BRIEFING-20261225-98",
   "pibType": "AREA",
   "request": {
     "exclude": [
@@ -2125,8 +2090,8 @@
       "type": "INCLUDE"
     },
     "traffic": "IV",
-    "validityEnd": "2026-12-26T16:15:00Z",
-    "validityStart": "2026-12-25T16:15:00Z"
+    "validityEnd": "2026-12-26T21:30:00Z",
+    "validityStart": "2026-12-25T21:30:00Z"
   },
   "serviceType": "FULL",
   "staticData": {
@@ -2364,7 +2329,7 @@
                 },
                 {
                   "link": false,
-                  "referenceId": "63933807854364625",
+                  "referenceId": "63933830234616305",
                   "structureType": "REFERENCE"
                 }
               ],
@@ -2407,11 +2372,6 @@
                 {
                   "link": false,
                   "referenceId": "63928941240012673",
-                  "structureType": "REFERENCE"
-                },
-                {
-                  "link": false,
-                  "referenceId": "63933790522718305",
                   "structureType": "REFERENCE"
                 }
               ],
