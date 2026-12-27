@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-27T16:30:00.398Z",
+  "createdAt": "2026-12-27T20:45:00.399Z",
   "dynamicData": {
     "notams": [
       {
@@ -181,74 +181,6 @@
           "end": "2027-01-18T14:00:00Z",
           "est": true,
           "start": "2026-12-18T10:32:00Z"
-        }
-      },
-      {
-        "id": "63933121916930561",
-        "levels": {
-          "lower": "SFC",
-          "upper": "FL490"
-        },
-        "locations": [
-          "EETT"
-        ],
-        "notamId": {
-          "number": 3665,
-          "series": "A",
-          "year": 2026
-        },
-        "notamOffice": "EETN",
-        "qualifiers": {
-          "condition": "LW",
-          "coordinate": "5935N02837E",
-          "fir": "EETT",
-          "lower": 0,
-          "purpose": "M",
-          "radius": 19,
-          "scope": "W",
-          "subject": "WO",
-          "traffic": "IV",
-          "upper": 490
-        },
-        "schedule": "DAILY 1300-1800",
-        "text": "LIGHTSHOW (NARVA) WILL TAKE PLACE WITHIN: 594742.16N 0281158E -\r\nCLOCKWISE ARC OF 25NM CENTERED ON 592246N 0281158E - 592236.85N\r\n0290050.21E - 592246N 0281158E - 594742.16N 0281158E. LASER BEAMS MAY\r\nCAUSE BLINDNESS UNTIL 5.5 NM AND FL340 IN ALL DIRECTIONS WITHIN\r\nVERTICAL SECTOR FROM 0 DEG TO 90 DEG FROM SFC. IN SAME SECTOR\r\nFLASHBLINDNESS AND COCKPIT ILLUMINATION MAY OCCUR UNTIL 25 NM AND\r\nFL490.",
-        "type": "N",
-        "validity": {
-          "end": "2026-12-27T18:00:00Z",
-          "start": "2026-12-19T13:00:00Z"
-        }
-      },
-      {
-        "id": "63933114770837681",
-        "levels": {
-          "lower": "SFC",
-          "upper": "2200FT AMSL"
-        },
-        "locations": [
-          "EEPU"
-        ],
-        "notamId": {
-          "number": 3662,
-          "series": "A",
-          "year": 2026
-        },
-        "notamOffice": "EETN",
-        "qualifiers": {
-          "condition": "CA",
-          "fir": "EETT",
-          "lower": 0,
-          "purpose": "BO",
-          "radius": 2,
-          "scope": "AW",
-          "subject": "RD",
-          "traffic": "IV",
-          "upper": 22
-        },
-        "text": "DANGER AREA EED32 (KIKEPERA) ACTIVATED. INFO ABOUT ACTIVATION\r\nAVAILABLE FROM +372 5303 2206.",
-        "type": "N",
-        "validity": {
-          "end": "2026-12-27T17:59:00Z",
-          "start": "2026-12-27T05:00:00Z"
         }
       },
       {
@@ -2213,8 +2145,8 @@
       }
     ]
   },
-  "id": "8581fe46-09d3-4d48-bd96-a55621182bed",
-  "identifier": "BRIEFING-20261227-78",
+  "id": "660a4a07-aa40-4092-bb86-32d03a10f88c",
+  "identifier": "BRIEFING-20261227-95",
   "pibType": "AREA",
   "request": {
     "exclude": [
@@ -2262,8 +2194,8 @@
       "type": "INCLUDE"
     },
     "traffic": "IV",
-    "validityEnd": "2026-12-28T16:30:00Z",
-    "validityStart": "2026-12-27T16:30:00Z"
+    "validityEnd": "2026-12-28T20:45:00Z",
+    "validityStart": "2026-12-27T20:45:00Z"
   },
   "serviceType": "FULL",
   "staticData": {
@@ -2415,11 +2347,6 @@
             },
             {
               "content": [
-                {
-                  "link": false,
-                  "referenceId": "63933114770837681",
-                  "structureType": "REFERENCE"
-                },
                 {
                   "link": false,
                   "referenceId": "63931194538300833",
@@ -2631,16 +2558,6 @@
             {
               "link": true,
               "referenceId": "63933437833867713",
-              "structureType": "REFERENCE"
-            },
-            {
-              "link": false,
-              "referenceId": "63933121916930561",
-              "structureType": "REFERENCE"
-            },
-            {
-              "link": true,
-              "referenceId": "63933114770837681",
               "structureType": "REFERENCE"
             },
             {
