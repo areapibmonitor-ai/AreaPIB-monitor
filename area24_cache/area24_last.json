@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-26T22:45:00.439Z",
+  "createdAt": "2026-12-27T02:15:00.397Z",
   "dynamicData": {
     "notams": [
       {
@@ -831,6 +831,40 @@
         }
       },
       {
+        "id": "63932486352602001",
+        "levels": {
+          "lower": "SFC",
+          "upper": "1900FT AMSL"
+        },
+        "locations": [
+          "EETU"
+        ],
+        "notamId": {
+          "number": 3572,
+          "series": "A",
+          "year": 2026
+        },
+        "notamOffice": "EETN",
+        "qualifiers": {
+          "condition": "CA",
+          "fir": "EETT",
+          "lower": 0,
+          "purpose": "BO",
+          "radius": 1,
+          "scope": "AW",
+          "subject": "RD",
+          "traffic": "IV",
+          "upper": 19
+        },
+        "schedule": "11 0600-1159, 14 30 0600-1859, 15-16 0600-1559, 17 21-22 28\r\n1000-1859, 18 0600-1459, 20 0700-1659",
+        "text": "DANGER AREA EED2 (UNIKULA) ACTIVATED. INFO ABOUT ACTIVATION\r\nAVAILABLE FROM: +372 5750 3538. AREA DEACTIVATION IS POSSIBLE BY ATS.",
+        "type": "N",
+        "validity": {
+          "end": "2026-12-30T18:59:00Z",
+          "start": "2026-12-11T06:00:00Z"
+        }
+      },
+      {
         "id": "63932221262906673",
         "locations": [
           "EETN"
@@ -1486,6 +1520,41 @@
         }
       },
       {
+        "id": "63931103227912769",
+        "levels": {
+          "lower": "SFC",
+          "upper": "4000FT AMSL"
+        },
+        "locations": [
+          "EETT"
+        ],
+        "notamId": {
+          "number": 3422,
+          "series": "A",
+          "year": 2026
+        },
+        "notamOffice": "EETN",
+        "qualifiers": {
+          "condition": "CA",
+          "coordinate": "5748N02652E",
+          "fir": "EETT",
+          "lower": 0,
+          "purpose": "BO",
+          "radius": 5,
+          "scope": "W",
+          "subject": "RR",
+          "traffic": "IV",
+          "upper": 40
+        },
+        "schedule": "21-23 28-31 0600-1500",
+        "text": "TEMPORARY RESTRICTED AREA EER2589UAS ESTABLISHED FOR UNMANNED\r\nAIRCRAFT SYSTEM ACTIVITIES WITHIN: CIRCLE OF 8KM RADIUS CENTERED ON\r\n574817N 0265154E. PERMISSION FOR ENTERING THE AREA SHALL BE OBTAINED\r\nFROM TEL +372 554 6558 OR +372 5395 2654.",
+        "type": "N",
+        "validity": {
+          "end": "2026-12-31T15:00:00Z",
+          "start": "2026-12-21T06:00:00Z"
+        }
+      },
+      {
         "id": "63931039338539409",
         "locations": [
           "EETU"
@@ -1716,6 +1785,41 @@
         "validity": {
           "end": "2027-01-06T23:59:00Z",
           "start": "2026-12-24T00:00:00Z"
+        }
+      },
+      {
+        "id": "63929828166111601",
+        "levels": {
+          "lower": "SFC",
+          "upper": "4000FT AMSL"
+        },
+        "locations": [
+          "EETT"
+        ],
+        "notamId": {
+          "number": 3307,
+          "series": "A",
+          "year": 2026
+        },
+        "notamOffice": "EETN",
+        "qualifiers": {
+          "condition": "CA",
+          "coordinate": "5749N02717E",
+          "fir": "EETT",
+          "lower": 0,
+          "purpose": "BO",
+          "radius": 4,
+          "scope": "W",
+          "subject": "RR",
+          "traffic": "IV",
+          "upper": 40
+        },
+        "schedule": "01-04 07-11 14-18 21-23 28-31 0600-1500",
+        "text": "TEMPORARY RESTRICTED AREA EER2575UAS ESTABLISHED FOR UNMANNED\r\nAIRCRAFT SYSTEM ACTIVITIES WITHIN: CIRCLE OF 6.5KM RADIUS CENTERED ON\r\n574900N 0271700E. PERMISSION FOR ENTERING THE AREA SHALL BE OBTAINED\r\nFROM TEL +372 554 6558 OR +372 5395 2654.",
+        "type": "N",
+        "validity": {
+          "end": "2026-12-31T15:00:00Z",
+          "start": "2026-12-01T06:00:00Z"
         }
       },
       {
@@ -1974,16 +2078,16 @@
       }
     ]
   },
-  "id": "0d83ce7f-a7f6-4d38-be99-b40cd079dff7",
-  "identifier": "BRIEFING-20261226-103",
+  "id": "ef3fd8a5-093e-4f43-96d1-5eebd0759098",
+  "identifier": "BRIEFING-20261227-10",
   "pibType": "AREA",
   "request": {
     "exclude": [
       {
-        "nof": "EVRA"
+        "nof": "EYVN"
       },
       {
-        "nof": "EYVN"
+        "nof": "EVRA"
       }
     ],
     "limits": {
@@ -2023,8 +2127,8 @@
       "type": "INCLUDE"
     },
     "traffic": "IV",
-    "validityEnd": "2026-12-27T22:45:00Z",
-    "validityStart": "2026-12-26T22:45:00Z"
+    "validityEnd": "2026-12-28T02:15:00Z",
+    "validityStart": "2026-12-27T02:15:00Z"
   },
   "serviceType": "FULL",
   "staticData": {
@@ -2274,6 +2378,11 @@
                 },
                 {
                   "link": false,
+                  "referenceId": "63932486352602001",
+                  "structureType": "REFERENCE"
+                },
+                {
+                  "link": false,
                   "referenceId": "63931194355536497",
                   "structureType": "REFERENCE"
                 },
@@ -2410,6 +2519,11 @@
               "structureType": "REFERENCE"
             },
             {
+              "link": true,
+              "referenceId": "63932486352602001",
+              "structureType": "REFERENCE"
+            },
+            {
               "link": false,
               "referenceId": "63931364270212257",
               "structureType": "REFERENCE"
@@ -2466,12 +2580,22 @@
             },
             {
               "link": false,
+              "referenceId": "63931103227912769",
+              "structureType": "REFERENCE"
+            },
+            {
+              "link": false,
               "referenceId": "63931025895120033",
               "structureType": "REFERENCE"
             },
             {
               "link": false,
               "referenceId": "63931025796066865",
+              "structureType": "REFERENCE"
+            },
+            {
+              "link": false,
+              "referenceId": "63929828166111601",
               "structureType": "REFERENCE"
             },
             {
