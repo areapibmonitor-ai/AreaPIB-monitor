@@ -1,7 +1,47 @@
 {
-  "createdAt": "2026-12-29T09:45:00.487Z",
+  "createdAt": "2026-12-29T17:30:02.086Z",
   "dynamicData": {
     "notams": [
+      {
+        "id": "63934136872040897",
+        "levels": {
+          "lower": "SFC",
+          "upper": "450FT AGL"
+        },
+        "locations": [
+          "EETT"
+        ],
+        "notamId": {
+          "number": 3719,
+          "series": "A",
+          "year": 2026
+        },
+        "notamOffice": "EETN",
+        "qualifiers": {
+          "condition": "CA",
+          "coordinate": "5922N02656E",
+          "fir": "EETT",
+          "lower": 0,
+          "purpose": "BO",
+          "radius": 1,
+          "scope": "W",
+          "subject": "RD",
+          "traffic": "IV",
+          "upper": 9
+        },
+        "referenceId": {
+          "number": 3204,
+          "series": "A",
+          "year": 2026
+        },
+        "text": "TEMPORARY DANGER AREA EED2519B ESTABLISHED FOR SLACKLINE BETWEEN\r\nKIVIOLI TUHAMAGI AND KIVIOLI UUS TUHAMAGI WITHIN: 592139N 0265540E -\r\n592145N 0265540E - 592146N 0265716E - 592139N 0265717E - 592139N\r\n0265540E. SLACKLINE ATTACHMENT POINTS ARE ILLUMINATED AT NIGHT.",
+        "type": "R",
+        "validity": {
+          "end": "2027-03-30T10:00:00Z",
+          "est": true,
+          "start": "2026-12-29T10:26:00Z"
+        }
+      },
       {
         "id": "63934063133444225",
         "levels": {
@@ -511,39 +551,6 @@
         "validity": {
           "end": "2026-12-31T11:59:00Z",
           "start": "2026-12-30T07:00:00Z"
-        }
-      },
-      {
-        "id": "63933115049479457",
-        "levels": {
-          "lower": "SFC",
-          "upper": "1700FT AMSL"
-        },
-        "locations": [
-          "EETN"
-        ],
-        "notamId": {
-          "number": 3663,
-          "series": "A",
-          "year": 2026
-        },
-        "notamOffice": "EETN",
-        "qualifiers": {
-          "condition": "CA",
-          "fir": "EETT",
-          "lower": 0,
-          "purpose": "BO",
-          "radius": 3,
-          "scope": "AW",
-          "subject": "RD",
-          "traffic": "IV",
-          "upper": 17
-        },
-        "text": "DANGER AREA EED20 (MANNIKU) ACTIVATED. INFO ABOUT ACTIVATION\r\nAVAILABLE FROM +372 503 4102.",
-        "type": "N",
-        "validity": {
-          "end": "2026-12-29T10:59:00Z",
-          "start": "2026-12-29T08:00:00Z"
         }
       },
       {
@@ -2048,46 +2055,6 @@
         }
       },
       {
-        "id": "63928939286317729",
-        "levels": {
-          "lower": "SFC",
-          "upper": "450FT AGL"
-        },
-        "locations": [
-          "EETT"
-        ],
-        "notamId": {
-          "number": 3204,
-          "series": "A",
-          "year": 2026
-        },
-        "notamOffice": "EETN",
-        "qualifiers": {
-          "condition": "CA",
-          "coordinate": "5922N02656E",
-          "fir": "EETT",
-          "lower": 0,
-          "purpose": "BO",
-          "radius": 1,
-          "scope": "W",
-          "subject": "RD",
-          "traffic": "IV",
-          "upper": 9
-        },
-        "referenceId": {
-          "number": 2092,
-          "series": "A",
-          "year": 2026
-        },
-        "text": "TEMPORARY DANGER AREA EED2519B ESTABLISHED FOR SLACKLINE BETWEEN\r\nKIVIOLI TUHAMAGI AND KIVIOLI UUS TUHAMAGI WITHIN: 592139N 0265540E -\r\n592145N 0265540E - 592146N 0265716E - 592139N 0265717E - 592139N\r\n0265540E. SLACKLINE ATTACHMENT POINTS ARE ILLUMINATED AT NIGHT.",
-        "type": "R",
-        "validity": {
-          "end": "2026-12-30T10:00:00Z",
-          "est": true,
-          "start": "2026-10-30T06:40:00Z"
-        }
-      },
-      {
         "id": "63928249112289681",
         "levels": {
           "lower": "SFC",
@@ -2197,8 +2164,8 @@
     "snowtams": [
       {
         "aerodrome": "EEKA",
-        "id": "63934115139252545",
-        "number": 232,
+        "id": "63934141194428129",
+        "number": 233,
         "runway": [
           {
             "adjacentSnowbanks": false,
@@ -2226,50 +2193,14 @@
                 "depth": "NR"
               }
             ],
-            "time": "2026-12-29T04:25:00Z"
-          }
-        ]
-      },
-      {
-        "aerodrome": "EEKE",
-        "id": "63934117495640641",
-        "number": 252,
-        "remarks": "RWY 05/23 AND APN S CLSD",
-        "runway": [
-          {
-            "adjacentSnowbanks": false,
-            "chemicalTreatment": false,
-            "designator": "17",
-            "driftingSnow": false,
-            "looseSand": false,
-            "thirds": [
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              },
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              },
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              }
-            ],
-            "time": "2026-12-29T05:03:00Z"
+            "time": "2026-12-29T11:39:00Z"
           }
         ]
       },
       {
         "aerodrome": "EEPU",
-        "id": "63934115586604689",
-        "number": 410,
+        "id": "63934149267776465",
+        "number": 411,
         "runway": [
           {
             "adjacentSnowbanks": false,
@@ -2297,14 +2228,14 @@
                 "depth": "NR"
               }
             ],
-            "time": "2026-12-29T04:32:00Z"
+            "time": "2026-12-29T13:43:00Z"
           }
         ]
       },
       {
         "aerodrome": "EETN",
-        "id": "63934131613765937",
-        "number": 1792,
+        "id": "63934153141427649",
+        "number": 1793,
         "runway": [
           {
             "adjacentSnowbanks": false,
@@ -2332,57 +2263,22 @@
                 "depth": "NR"
               }
             ],
-            "time": "2026-12-29T08:59:00Z"
-          }
-        ]
-      },
-      {
-        "aerodrome": "EETU",
-        "id": "63934124874915873",
-        "number": 964,
-        "runway": [
-          {
-            "adjacentSnowbanks": false,
-            "chemicalTreatment": false,
-            "designator": "08",
-            "driftingSnow": false,
-            "looseSand": false,
-            "thirds": [
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              },
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              },
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              }
-            ],
-            "time": "2026-12-29T07:07:00Z"
+            "time": "2026-12-29T14:58:00Z"
           }
         ]
       }
     ]
   },
-  "id": "7edfa822-2192-4063-b878-a4825f47ec86",
-  "identifier": "BRIEFING-20261229-51",
+  "id": "a2b40dcd-48a3-48e7-9594-6b7fa62c2bd3",
+  "identifier": "BRIEFING-20261229-82",
   "pibType": "AREA",
   "request": {
     "exclude": [
       {
-        "nof": "EYVN"
+        "nof": "EVRA"
       },
       {
-        "nof": "EVRA"
+        "nof": "EYVN"
       }
     ],
     "limits": {
@@ -2422,8 +2318,8 @@
       "type": "INCLUDE"
     },
     "traffic": "IV",
-    "validityEnd": "2026-12-30T09:45:00Z",
-    "validityStart": "2026-12-29T09:45:00Z"
+    "validityEnd": "2026-12-30T17:30:00Z",
+    "validityStart": "2026-12-29T17:30:00Z"
   },
   "serviceType": "FULL",
   "staticData": {
@@ -2538,7 +2434,7 @@
                 },
                 {
                   "link": false,
-                  "referenceId": "63934115139252545",
+                  "referenceId": "63934141194428129",
                   "structureType": "REFERENCE"
                 }
               ],
@@ -2572,11 +2468,6 @@
                   "link": false,
                   "referenceId": "63931106497770897",
                   "structureType": "REFERENCE"
-                },
-                {
-                  "link": false,
-                  "referenceId": "63934117495640641",
-                  "structureType": "REFERENCE"
                 }
               ],
               "staticDataId": "63544203142761216",
@@ -2597,7 +2488,7 @@
                 },
                 {
                   "link": false,
-                  "referenceId": "63934115586604689",
+                  "referenceId": "63934149267776465",
                   "structureType": "REFERENCE"
                 }
               ],
@@ -2627,11 +2518,6 @@
                 {
                   "link": false,
                   "referenceId": "63933960970225953",
-                  "structureType": "REFERENCE"
-                },
-                {
-                  "link": false,
-                  "referenceId": "63933115049479457",
                   "structureType": "REFERENCE"
                 },
                 {
@@ -2691,7 +2577,7 @@
                 },
                 {
                   "link": false,
-                  "referenceId": "63934131613765937",
+                  "referenceId": "63934153141427649",
                   "structureType": "REFERENCE"
                 }
               ],
@@ -2739,11 +2625,6 @@
                 {
                   "link": false,
                   "referenceId": "63928941240012673",
-                  "structureType": "REFERENCE"
-                },
-                {
-                  "link": false,
-                  "referenceId": "63934124874915873",
                   "structureType": "REFERENCE"
                 }
               ],
@@ -2805,6 +2686,11 @@
           "content": [
             {
               "link": false,
+              "referenceId": "63934136872040897",
+              "structureType": "REFERENCE"
+            },
+            {
+              "link": false,
               "referenceId": "63934063133444225",
               "structureType": "REFERENCE"
             },
@@ -2851,11 +2737,6 @@
             {
               "link": true,
               "referenceId": "63933115196004001",
-              "structureType": "REFERENCE"
-            },
-            {
-              "link": true,
-              "referenceId": "63933115049479457",
               "structureType": "REFERENCE"
             },
             {
@@ -2946,11 +2827,6 @@
             {
               "link": false,
               "referenceId": "63929672589093329",
-              "structureType": "REFERENCE"
-            },
-            {
-              "link": false,
-              "referenceId": "63928939286317729",
               "structureType": "REFERENCE"
             },
             {
