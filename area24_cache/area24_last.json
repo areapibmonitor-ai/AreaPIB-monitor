@@ -1,5 +1,5 @@
 {
-  "createdAt": "2026-12-29T22:45:00.462Z",
+  "createdAt": "2026-12-30T03:15:00.564Z",
   "dynamicData": {
     "notams": [
       {
@@ -1254,40 +1254,6 @@
         }
       },
       {
-        "id": "63931288312736657",
-        "levels": {
-          "lower": "SFC",
-          "upper": "300FT AGL"
-        },
-        "locations": [
-          "EETN"
-        ],
-        "notamId": {
-          "number": 3456,
-          "series": "A",
-          "year": 2026
-        },
-        "notamOffice": "EETN",
-        "qualifiers": {
-          "condition": "CA",
-          "coordinate": "5930N02459E",
-          "fir": "EETT",
-          "lower": 0,
-          "purpose": "BO",
-          "radius": 2,
-          "scope": "AW",
-          "subject": "RR",
-          "traffic": "IV",
-          "upper": 4
-        },
-        "text": "TEMPORARY RESTRICTED AREA EER2650 ESTABLISHED FOR RESTRICT\r\nUNMANNED AIRCRAFT FLIGHTS WITHIN: 592845.88N 0245805.74E - 592924.89N\r\n0245613.65E - 592940N 0245559.50E -593010.10N 0245553.90E -\r\n593054.40N 0245656.90E - 593017.10N 0250128.30E - 593009.87N\r\n0250140.91E - 592931.82N 0250045.71E - 592847.01N 0245856.24E -\r\n592845.88N 0245805.74E. UNMANNED AIRCRAFT PROHIBITED IN THE AREA\r\nWITHOUT PRIOR PERMISSION. PERMISSION SHALL BE OBTAINED FROM\r\nSECURITY(AT)TS.EE OR TEL. +37253404332.",
-        "type": "N",
-        "validity": {
-          "end": "2026-12-30T02:59:00Z",
-          "start": "2026-11-26T11:12:00Z"
-        }
-      },
-      {
         "id": "63931277184362193",
         "locations": [
           "EETT"
@@ -2194,8 +2160,8 @@
     "snowtams": [
       {
         "aerodrome": "EETN",
-        "id": "63934173708058865",
-        "number": 1794,
+        "id": "63934195694591313",
+        "number": 1795,
         "runway": [
           {
             "adjacentSnowbanks": false,
@@ -2223,7 +2189,7 @@
                 "depth": "NR"
               }
             ],
-            "time": "2026-12-29T20:41:00Z"
+            "time": "2026-12-30T02:48:00Z"
           }
         ]
       },
@@ -2264,16 +2230,16 @@
       }
     ]
   },
-  "id": "da643697-c00c-4f97-a4ea-2e2ff679bb48",
-  "identifier": "BRIEFING-20261229-103",
+  "id": "61136777-4ed1-4542-b8d8-d1d629c4ee9c",
+  "identifier": "BRIEFING-20261230-14",
   "pibType": "AREA",
   "request": {
     "exclude": [
       {
-        "nof": "EVRA"
+        "nof": "EYVN"
       },
       {
-        "nof": "EYVN"
+        "nof": "EVRA"
       }
     ],
     "limits": {
@@ -2313,8 +2279,8 @@
       "type": "INCLUDE"
     },
     "traffic": "IV",
-    "validityEnd": "2026-12-30T22:45:00Z",
-    "validityStart": "2026-12-29T22:45:00Z"
+    "validityEnd": "2026-12-31T03:15:00Z",
+    "validityStart": "2026-12-30T03:15:00Z"
   },
   "serviceType": "FULL",
   "staticData": {
@@ -2562,12 +2528,7 @@
                 },
                 {
                   "link": false,
-                  "referenceId": "63931288312736657",
-                  "structureType": "REFERENCE"
-                },
-                {
-                  "link": false,
-                  "referenceId": "63934173708058865",
+                  "referenceId": "63934195694591313",
                   "structureType": "REFERENCE"
                 }
               ],
@@ -2747,11 +2708,6 @@
             {
               "link": false,
               "referenceId": "63931360408274593",
-              "structureType": "REFERENCE"
-            },
-            {
-              "link": true,
-              "referenceId": "63931288312736657",
               "structureType": "REFERENCE"
             },
             {
