@@ -1,7 +1,75 @@
 {
-  "createdAt": "2027-01-01T09:30:00.366Z",
+  "createdAt": "2027-01-01T17:45:00.401Z",
   "dynamicData": {
     "notams": [
+      {
+        "id": "63934405838611153",
+        "locations": [
+          "EETN"
+        ],
+        "notamId": {
+          "number": 2,
+          "series": "A",
+          "year": 2027
+        },
+        "notamOffice": "EETN",
+        "qualifiers": {
+          "condition": "CG",
+          "fir": "EETT",
+          "lower": 0,
+          "purpose": "NBO",
+          "radius": 5,
+          "scope": "A",
+          "subject": "IT",
+          "traffic": "I",
+          "upper": 999
+        },
+        "referenceId": {
+          "number": 3704,
+          "series": "A",
+          "year": 2026
+        },
+        "text": "ILS RWY 26 DOWNGRADED TO CAT I.",
+        "type": "R",
+        "validity": {
+          "end": "2027-01-08T14:00:00Z",
+          "start": "2027-01-01T13:09:00Z"
+        }
+      },
+      {
+        "id": "63934402036837073",
+        "locations": [
+          "EETU"
+        ],
+        "notamId": {
+          "number": 1,
+          "series": "A",
+          "year": 2027
+        },
+        "notamOffice": "EETN",
+        "qualifiers": {
+          "condition": "XX",
+          "fir": "EETT",
+          "lower": 0,
+          "purpose": "BO",
+          "radius": 34,
+          "scope": "AE",
+          "subject": "SF",
+          "traffic": "IV",
+          "upper": 95
+        },
+        "referenceId": {
+          "number": 3702,
+          "series": "A",
+          "year": 2026
+        },
+        "text": "TARTU AFIS HR OF SERVICE:\r\nMON TUE WED FRI 0330-0430 0700-1000 1130-1400 2200-2330,\r\nTHU 0330-0430 0700-1400 2200-2330,\r\nSAT 0330-0430,\r\nSUN 0730-1000 1100-1400 2200-2330\r\nSERVICE MAY BE AVAILABLE OUTSIDE PUBLISHED OPERATING HOURS. IF\r\nSERVICE IS NOT AVAILABLE, INFORMATION ON ATIS CHANNEL 123.130.",
+        "type": "R",
+        "validity": {
+          "end": "2027-01-31T23:59:00Z",
+          "start": "2027-01-01T12:05:00Z"
+        }
+      },
       {
         "id": "63934313015599601",
         "levels": {
@@ -140,122 +208,6 @@
         }
       },
       {
-        "id": "63934235862264337",
-        "locations": [
-          "EEKA"
-        ],
-        "notamId": {
-          "number": 3737,
-          "series": "A",
-          "year": 2026
-        },
-        "notamOffice": "EETN",
-        "qualifiers": {
-          "condition": "AH",
-          "fir": "EETT",
-          "lower": 0,
-          "purpose": "BO",
-          "radius": 5,
-          "scope": "A",
-          "subject": "FI",
-          "traffic": "IV",
-          "upper": 999
-        },
-        "text": "DE-ICING HR OF SER: 1300-1630.",
-        "type": "N",
-        "validity": {
-          "end": "2027-01-01T16:30:00Z",
-          "start": "2027-01-01T04:00:00Z"
-        }
-      },
-      {
-        "id": "63934235601431569",
-        "locations": [
-          "EEKA"
-        ],
-        "notamId": {
-          "number": 3736,
-          "series": "A",
-          "year": 2026
-        },
-        "notamOffice": "EETN",
-        "qualifiers": {
-          "condition": "AH",
-          "fir": "EETT",
-          "lower": 0,
-          "purpose": "BO",
-          "radius": 5,
-          "scope": "A",
-          "subject": "FU",
-          "traffic": "IV",
-          "upper": 999
-        },
-        "text": "FUELLING HR OF SER: 1300-1630.",
-        "type": "N",
-        "validity": {
-          "end": "2027-01-01T16:30:00Z",
-          "start": "2027-01-01T04:00:00Z"
-        }
-      },
-      {
-        "id": "63934235521265617",
-        "locations": [
-          "EEKA"
-        ],
-        "notamId": {
-          "number": 3735,
-          "series": "A",
-          "year": 2026
-        },
-        "notamOffice": "EETN",
-        "qualifiers": {
-          "condition": "AH",
-          "fir": "EETT",
-          "lower": 0,
-          "purpose": "BO",
-          "radius": 5,
-          "scope": "A",
-          "subject": "FA",
-          "traffic": "IV",
-          "upper": 999
-        },
-        "text": "HANDLING OPR HR: 1300-1630.",
-        "type": "N",
-        "validity": {
-          "end": "2027-01-01T16:30:00Z",
-          "start": "2027-01-01T04:00:00Z"
-        }
-      },
-      {
-        "id": "63934235282703457",
-        "locations": [
-          "EEKA"
-        ],
-        "notamId": {
-          "number": 3734,
-          "series": "A",
-          "year": 2026
-        },
-        "notamOffice": "EETN",
-        "qualifiers": {
-          "condition": "XX",
-          "fir": "EETT",
-          "lower": 0,
-          "purpose": "BO",
-          "radius": 13,
-          "scope": "AE",
-          "subject": "SF",
-          "traffic": "IV",
-          "upper": 50
-        },
-        "text": "KARDLA AFIS OPR HR: 1300-1630.",
-        "type": "N",
-        "validity": {
-          "end": "2027-01-01T16:30:00Z",
-          "start": "2027-01-01T04:00:00Z"
-        }
-      },
-      {
         "id": "63934225853222081",
         "levels": {
           "lower": "SFC",
@@ -383,35 +335,6 @@
           "end": "2027-03-31T14:00:00Z",
           "est": true,
           "start": "2026-12-29T18:20:00Z"
-        }
-      },
-      {
-        "id": "63934141445188385",
-        "locations": [
-          "EEPU"
-        ],
-        "notamId": {
-          "number": 3721,
-          "series": "A",
-          "year": 2026
-        },
-        "notamOffice": "EETN",
-        "qualifiers": {
-          "condition": "XX",
-          "fir": "EETT",
-          "lower": 0,
-          "purpose": "BO",
-          "radius": 15,
-          "scope": "AE",
-          "subject": "SF",
-          "traffic": "IV",
-          "upper": 50
-        },
-        "text": "PARNU AFIS OPR HR:\r\nDEC 31 0600-1130\r\nJAN 01 CLSD.",
-        "type": "N",
-        "validity": {
-          "end": "2027-01-01T14:30:00Z",
-          "start": "2026-12-31T06:00:00Z"
         }
       },
       {
@@ -689,35 +612,6 @@
         }
       },
       {
-        "id": "63933960970225953",
-        "locations": [
-          "EETN"
-        ],
-        "notamId": {
-          "number": 3704,
-          "series": "A",
-          "year": 2026
-        },
-        "notamOffice": "EETN",
-        "qualifiers": {
-          "condition": "CG",
-          "fir": "EETT",
-          "lower": 0,
-          "purpose": "NBO",
-          "radius": 5,
-          "scope": "A",
-          "subject": "IT",
-          "traffic": "I",
-          "upper": 999
-        },
-        "text": "ILS RWY 26 DOWNGRADED TO CAT I.",
-        "type": "N",
-        "validity": {
-          "end": "2027-01-01T14:00:00Z",
-          "start": "2026-12-27T09:35:00Z"
-        }
-      },
-      {
         "id": "63933955445753713",
         "locations": [
           "EEKE"
@@ -740,35 +634,6 @@
           "upper": 50
         },
         "text": "KURESSAARE AFIS HR OF SERVICE:\r\nMON TUE WED FRI 0530-0930 1100-1755,\r\nTHU 0530-1755,\r\nSAT 0730-1100,\r\nSUN 1400-1755.\r\nSERVICE MAY BE AVAILABLE OUTSIDE PUBLISHED OPERATING HOURS.",
-        "type": "N",
-        "validity": {
-          "end": "2027-01-31T23:59:00Z",
-          "start": "2027-01-01T00:00:00Z"
-        }
-      },
-      {
-        "id": "63933955245019393",
-        "locations": [
-          "EETU"
-        ],
-        "notamId": {
-          "number": 3702,
-          "series": "A",
-          "year": 2026
-        },
-        "notamOffice": "EETN",
-        "qualifiers": {
-          "condition": "XX",
-          "fir": "EETT",
-          "lower": 0,
-          "purpose": "BO",
-          "radius": 34,
-          "scope": "AE",
-          "subject": "SF",
-          "traffic": "IV",
-          "upper": 95
-        },
-        "text": "TARTU AFIS HR OF SERVICE:\r\nMON TUE WED FRI 0330-0430 0700-1000 1130-1400 2200-2330,\r\nTHU 0330-0430 0700-1400 2200-2330,\r\nSAT 0330-0430,\r\nSUN 0730-1000 1100-1400 2200-2330\r\nEXC 23 0330-0430 0700-1400\r\n24 0330-0430 1100-1400 2200-2330\r\nSERVICE MAY BE AVAILABLE OUTSIDE PUBLISHED OPERATING HOURS. IF\r\nSERVICE IS NOT AVAILABLE, INFORMATION ON ATIS CHANNEL 123.130.",
         "type": "N",
         "validity": {
           "end": "2027-01-31T23:59:00Z",
@@ -2180,9 +2045,44 @@
     ],
     "snowtams": [
       {
-        "aerodrome": "EEKE",
-        "id": "63934376178523169",
+        "aerodrome": "EEKA",
+        "id": "63934406210362337",
         "number": 1,
+        "runway": [
+          {
+            "adjacentSnowbanks": false,
+            "chemicalTreatment": false,
+            "designator": "14",
+            "driftingSnow": false,
+            "looseSand": false,
+            "thirds": [
+              {
+                "code": 5,
+                "condition": "WET",
+                "coverage": "100",
+                "depth": "NR"
+              },
+              {
+                "code": 5,
+                "condition": "WET",
+                "coverage": "100",
+                "depth": "NR"
+              },
+              {
+                "code": 5,
+                "condition": "WET",
+                "coverage": "100",
+                "depth": "NR"
+              }
+            ],
+            "time": "2027-01-01T13:10:00Z"
+          }
+        ]
+      },
+      {
+        "aerodrome": "EEKE",
+        "id": "63934411222139617",
+        "number": 2,
         "remarks": "RWY 05/23 AND APN S CLSD",
         "runway": [
           {
@@ -2211,14 +2111,14 @@
                 "depth": "NR"
               }
             ],
-            "time": "2027-01-01T04:54:00Z"
+            "time": "2027-01-01T14:39:00Z"
           }
         ]
       },
       {
         "aerodrome": "EEPU",
-        "id": "63934375480960225",
-        "number": 1,
+        "id": "63934408278680465",
+        "number": 2,
         "runway": [
           {
             "adjacentSnowbanks": false,
@@ -2246,13 +2146,48 @@
                 "depth": "NR"
               }
             ],
-            "time": "2027-01-01T04:40:00Z"
+            "time": "2027-01-01T13:45:00Z"
           }
         ]
       },
       {
         "aerodrome": "EETN",
-        "id": "63934390682985057",
+        "id": "63934410170678257",
+        "number": 2,
+        "runway": [
+          {
+            "adjacentSnowbanks": false,
+            "chemicalTreatment": false,
+            "designator": "08",
+            "driftingSnow": false,
+            "looseSand": false,
+            "thirds": [
+              {
+                "code": 5,
+                "condition": "WET",
+                "coverage": "100",
+                "depth": "NR"
+              },
+              {
+                "code": 5,
+                "condition": "WET",
+                "coverage": "100",
+                "depth": "NR"
+              },
+              {
+                "code": 5,
+                "condition": "WET",
+                "coverage": "100",
+                "depth": "NR"
+              }
+            ],
+            "time": "2027-01-01T14:22:00Z"
+          }
+        ]
+      },
+      {
+        "aerodrome": "EETU",
+        "id": "63934393984075297",
         "number": 1,
         "runway": [
           {
@@ -2281,57 +2216,22 @@
                 "depth": "NR"
               }
             ],
-            "time": "2027-01-01T08:57:00Z"
-          }
-        ]
-      },
-      {
-        "aerodrome": "EETU",
-        "id": "63934369135855825",
-        "number": 972,
-        "runway": [
-          {
-            "adjacentSnowbanks": false,
-            "chemicalTreatment": false,
-            "designator": "08",
-            "driftingSnow": false,
-            "looseSand": false,
-            "thirds": [
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              },
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              },
-              {
-                "code": 5,
-                "condition": "WET",
-                "coverage": "100",
-                "depth": "NR"
-              }
-            ],
-            "time": "2027-01-01T02:58:00Z"
+            "time": "2027-01-01T09:51:00Z"
           }
         ]
       }
     ]
   },
-  "id": "90adbf3e-b546-4bb1-ad3e-1e0a87851721",
-  "identifier": "BRIEFING-20270101-50",
+  "id": "0c8a10f5-5af0-4085-8b51-52a903bde1b8",
+  "identifier": "BRIEFING-20270101-83",
   "pibType": "AREA",
   "request": {
     "exclude": [
       {
-        "nof": "EYVN"
+        "nof": "EVRA"
       },
       {
-        "nof": "EVRA"
+        "nof": "EYVN"
       }
     ],
     "limits": {
@@ -2371,8 +2271,8 @@
       "type": "INCLUDE"
     },
     "traffic": "IV",
-    "validityEnd": "2027-01-02T09:30:00Z",
-    "validityStart": "2027-01-01T09:30:00Z"
+    "validityEnd": "2027-01-02T17:45:00Z",
+    "validityStart": "2027-01-01T17:45:00Z"
   },
   "serviceType": "FULL",
   "staticData": {
@@ -2472,27 +2372,12 @@
               "content": [
                 {
                   "link": false,
-                  "referenceId": "63934235862264337",
-                  "structureType": "REFERENCE"
-                },
-                {
-                  "link": false,
-                  "referenceId": "63934235601431569",
-                  "structureType": "REFERENCE"
-                },
-                {
-                  "link": false,
-                  "referenceId": "63934235521265617",
-                  "structureType": "REFERENCE"
-                },
-                {
-                  "link": false,
-                  "referenceId": "63934235282703457",
-                  "structureType": "REFERENCE"
-                },
-                {
-                  "link": false,
                   "referenceId": "63930156400540673",
+                  "structureType": "REFERENCE"
+                },
+                {
+                  "link": false,
+                  "referenceId": "63934406210362337",
                   "structureType": "REFERENCE"
                 }
               ],
@@ -2529,7 +2414,7 @@
                 },
                 {
                   "link": false,
-                  "referenceId": "63934376178523169",
+                  "referenceId": "63934411222139617",
                   "structureType": "REFERENCE"
                 }
               ],
@@ -2546,17 +2431,12 @@
               "content": [
                 {
                   "link": false,
-                  "referenceId": "63934141445188385",
-                  "structureType": "REFERENCE"
-                },
-                {
-                  "link": false,
                   "referenceId": "63931194538300833",
                   "structureType": "REFERENCE"
                 },
                 {
                   "link": false,
-                  "referenceId": "63934375480960225",
+                  "referenceId": "63934408278680465",
                   "structureType": "REFERENCE"
                 }
               ],
@@ -2585,12 +2465,12 @@
               "content": [
                 {
                   "link": false,
-                  "referenceId": "63934297003398081",
+                  "referenceId": "63934405838611153",
                   "structureType": "REFERENCE"
                 },
                 {
                   "link": false,
-                  "referenceId": "63933960970225953",
+                  "referenceId": "63934297003398081",
                   "structureType": "REFERENCE"
                 },
                 {
@@ -2640,7 +2520,7 @@
                 },
                 {
                   "link": false,
-                  "referenceId": "63934390682985057",
+                  "referenceId": "63934410170678257",
                   "structureType": "REFERENCE"
                 }
               ],
@@ -2652,17 +2532,17 @@
               "content": [
                 {
                   "link": false,
+                  "referenceId": "63934402036837073",
+                  "structureType": "REFERENCE"
+                },
+                {
+                  "link": false,
                   "referenceId": "63934313015599601",
                   "structureType": "REFERENCE"
                 },
                 {
                   "link": false,
                   "referenceId": "63934225504435473",
-                  "structureType": "REFERENCE"
-                },
-                {
-                  "link": false,
-                  "referenceId": "63933955245019393",
                   "structureType": "REFERENCE"
                 },
                 {
@@ -2692,7 +2572,7 @@
                 },
                 {
                   "link": false,
-                  "referenceId": "63934369135855825",
+                  "referenceId": "63934393984075297",
                   "structureType": "REFERENCE"
                 }
               ],
@@ -2708,22 +2588,12 @@
           "content": [
             {
               "link": true,
-              "referenceId": "63934235282703457",
-              "structureType": "REFERENCE"
-            },
-            {
-              "link": true,
-              "referenceId": "63934141445188385",
+              "referenceId": "63934402036837073",
               "structureType": "REFERENCE"
             },
             {
               "link": true,
               "referenceId": "63933955445753713",
-              "structureType": "REFERENCE"
-            },
-            {
-              "link": true,
-              "referenceId": "63933955245019393",
               "structureType": "REFERENCE"
             },
             {
